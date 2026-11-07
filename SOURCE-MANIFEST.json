@@ -1,0 +1,1879 @@
+{
+  "status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "family": "A-EMBED / F3",
+  "source_modules": [
+    {
+      "module": "Chapter02",
+      "file": "Chapter02.lean",
+      "source": "lean-modern/Chapter02.lean",
+      "sha256": "3019ef1caad4ab531143bd937fae56812bb9959a658bbe7368b5d5c761cc08af"
+    },
+    {
+      "module": "Chapter02Model",
+      "file": "Chapter02Model.lean",
+      "source": "lean-modern/Chapter02Model.lean",
+      "sha256": "01043a5cc7eb7291f008533cf2c8276773368541a7a15ef83756f50fc6f3a535"
+    },
+    {
+      "module": "Chapter10",
+      "file": "Chapter10.lean",
+      "source": "lean-modern/Chapter10.lean",
+      "sha256": "8a91be8dd1e48d1d263dad332c95e60745553bcd12aeefbfcf2093bfc521e77d"
+    },
+    {
+      "module": "AppendixA",
+      "file": "AppendixA.lean",
+      "source": "lean-modern/AppendixA.lean",
+      "sha256": "388b91a40bbec2428f4bd1e58cdd18dc62f19bde7aa9d566d6173831bc6ad95f"
+    },
+    {
+      "module": "AppendixAModel",
+      "file": "AppendixAModel.lean",
+      "source": "lean-modern/AppendixAModel.lean",
+      "sha256": "0c11600a4cecfe1fe077aafc9d852b1bcbeff5936d154ae6fb57224bbf0a3428"
+    },
+    {
+      "module": "AppendixAAssignment",
+      "file": "AppendixAAssignment.lean",
+      "source": "lean-modern/AppendixAAssignment.lean",
+      "sha256": "eb941e50799fcfda60df2d06c79f4a9590c31758480d1b30c57957f61312c912"
+    },
+    {
+      "module": "AppendixAEdges",
+      "file": "AppendixAEdges.lean",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "sha256": "6aac3974d2e1e5ac78218509a4c2d7b8f6408b532fcd2f233c9de973b75a0474"
+    },
+    {
+      "module": "AppendixAMaster",
+      "file": "AppendixAMaster.lean",
+      "source": "lean-modern/AppendixAMaster.lean",
+      "sha256": "d4f6dba16ba27118ba08c7be658280acd5173d578604a199ff99a8752a4cacc0"
+    },
+    {
+      "module": "AppendixAModelInterfaces",
+      "file": "AppendixAModelInterfaces.lean",
+      "source": "lean-modern/AppendixAModelInterfaces.lean",
+      "sha256": "6f3a88bd0ab4c9aefb421eb8bbc4f0f8be4ac29c364dc8b5c9aac6df1f6e3fdf"
+    },
+    {
+      "module": "MigrationListChain",
+      "file": "MigrationListChain.lean",
+      "source": "lean-modern/MigrationListChain.lean",
+      "sha256": "2718aee7381327f06343ac5e8cce710c113f524b952758b53e666c2186487e7a"
+    },
+    {
+      "module": "AppendixAPaths",
+      "file": "AppendixAPaths.lean",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "sha256": "50fc946f9986b36026766c83e7c4e4aa16dd6fc8cf91997e3b5056bc978ebe6e"
+    },
+    {
+      "module": "AppendixASelectors",
+      "file": "AppendixASelectors.lean",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "sha256": "99517b05ca73ebaf88bab9422c0847556b36bdeaff711b97b1db4a7a5f6aaacc"
+    },
+    {
+      "module": "AppendixACutProcedure",
+      "file": "AppendixACutProcedure.lean",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "sha256": "679903d8d7e813849ddad4e3ed699f3d6d6d23d7b06821a88e4dbc1d5de9469c"
+    },
+    {
+      "module": "AppendixAProcedure",
+      "file": "AppendixAProcedure.lean",
+      "source": "lean-modern/AppendixAProcedure.lean",
+      "sha256": "32200e91985f4590aa7803818e46b586a9a06dc48deb20ba474223ffb60bf8d7"
+    },
+    {
+      "module": "AppendixAMonolithic",
+      "file": "AppendixAMonolithic.lean",
+      "source": "lean-modern/AppendixAMonolithic.lean",
+      "sha256": "fb9e832593fad7b92c5fa167e3913b45196f89cfbf3d63dd316821bcf702d671"
+    },
+    {
+      "module": "AppendixAModelControls",
+      "file": "AppendixAModelControls.lean",
+      "source": "lean-modern/AppendixAModelControls.lean",
+      "sha256": "3a41f91b050485dc0238c1441bd74b14d45fef37a22125dafe663641adca3192"
+    },
+    {
+      "module": "AppendixAProcedureControls",
+      "file": "AppendixAProcedureControls.lean",
+      "source": "lean-modern/AppendixAProcedureControls.lean",
+      "sha256": "efa44dd74aa37d74599fb1eff9cf9d51e4c6807184af5af17676c51d0659610b"
+    }
+  ],
+  "independent_statement_definitions": [
+    {
+      "declaration": "Chapter10.bit",
+      "kind": "def",
+      "source": "lean-modern/Chapter10.lean",
+      "source_start_line": 16,
+      "slice_sha256": "00103ed9db71ebc6dcc21258af6f8c49a287c3b6a8b56347329494c954816105"
+    },
+    {
+      "declaration": "AppendixA.adjacent",
+      "kind": "def",
+      "source": "lean-modern/AppendixA.lean",
+      "source_start_line": 13,
+      "slice_sha256": "c93f08e2785cede80b1ef93e2ac23daa46906c5a3666ef2600bd02e5536de7c9"
+    },
+    {
+      "declaration": "AppendixA.fiberStep",
+      "kind": "def",
+      "source": "lean-modern/AppendixA.lean",
+      "source_start_line": 16,
+      "slice_sha256": "565cb78bd91062a4d8ddd33e84bf5c7666377d9f1a9405f01d788666052d2a1a"
+    },
+    {
+      "declaration": "AppendixA.connected",
+      "kind": "def",
+      "source": "lean-modern/AppendixA.lean",
+      "source_start_line": 19,
+      "slice_sha256": "baa458ca39ce4954dd5d45e4fce5c35669eded3d1504c58f0f039a7fad31350f"
+    },
+    {
+      "declaration": "AppendixA.boundary",
+      "kind": "def",
+      "source": "lean-modern/AppendixA.lean",
+      "source_start_line": 22,
+      "slice_sha256": "69c7341d7f6a7dd63c7dedf9590978ebc975aa9adf94223a737d32572f1a2a24"
+    },
+    {
+      "declaration": "AppendixATheory.Alpha",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 13,
+      "slice_sha256": "7484f3cc6e73eaab3a9e1e33abc501efe7e848de5c3b21160afe9042d9b4c22d"
+    },
+    {
+      "declaration": "AppendixATheory.fiber",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 15,
+      "slice_sha256": "4b0b673a89f6fd2315326de8cde8429d1865d815a294eab4168011caf96d30dd"
+    },
+    {
+      "declaration": "AppendixATheory.RowBounds",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 21,
+      "slice_sha256": "3ce394b9592a550cd55a4be8c73dbe78f048ef053ce8623159158e55a1951037"
+    },
+    {
+      "declaration": "AppendixATheory.EdgeCoverage",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 25,
+      "slice_sha256": "efb8a8d8758645afbd0740d51067d52c6da5ba7f74c5790a0c507561add64975"
+    },
+    {
+      "declaration": "AppendixATheory.NeighborRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 30,
+      "slice_sha256": "581f90c69ea9311bd1258766f708273048f41ab3c38b1b46d42803c315504939"
+    },
+    {
+      "declaration": "AppendixATheory.RelaxedMaster",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 34,
+      "slice_sha256": "b15b63505e58692e17036c772c66f908facbf1d263047330cb8f70842ab867de"
+    },
+    {
+      "declaration": "AppendixATheory.Embedding",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 38,
+      "slice_sha256": "d58a530261c601ee3c6fc436db064f10f35eead8fc258880c58764ff9b9c6c65"
+    },
+    {
+      "declaration": "AppendixATheory.footprint",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 43,
+      "slice_sha256": "e77b2c0fcca7b378febcddaddeef308acfa25e873ad4689f8b2b337279474b1a"
+    },
+    {
+      "declaration": "AppendixATheory.LoopFree",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModel.lean",
+      "source_start_line": 46,
+      "slice_sha256": "8243c22ddd642112b1eadfe45044d57b4dd0d044c3a4e845ed4aa6db6956f2af"
+    },
+    {
+      "declaration": "AppendixATheory.OrientedEdge",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 11,
+      "slice_sha256": "2541aba558fab91e1ba97bcf3dece1ee1a99c573a40d3e5d060c83904e760de2"
+    },
+    {
+      "declaration": "AppendixATheory.edgeOptions",
+      "kind": "def",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 13,
+      "slice_sha256": "095283858d0124d583db7df670956f8ffbdf8cbb0d44cfbb31bea4156aa45be5"
+    },
+    {
+      "declaration": "AppendixATheory.firstEnd",
+      "kind": "def",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 16,
+      "slice_sha256": "6b030fd44c772722674299e0a24d968170638c23b5a46a18efd70e3d93a49e18"
+    },
+    {
+      "declaration": "AppendixATheory.secondEnd",
+      "kind": "def",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 17,
+      "slice_sha256": "5b4ec483e63ecb6dbba409b4d966b05c639f9319cd9384b305350e4c93c6c97b"
+    },
+    {
+      "declaration": "AppendixATheory.ProductRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 68,
+      "slice_sha256": "b18062df41fdb667594c325572fb33e8b2f3c5e11dd50ad486957df9cc18f44b"
+    },
+    {
+      "declaration": "AppendixATheory.EdgeAux",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 75,
+      "slice_sha256": "6705fd41475dd88288df7e83fc35480edb77e316ff26e64fd2023257f0af94c9"
+    },
+    {
+      "declaration": "AppendixATheory.DeltaRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 77,
+      "slice_sha256": "3dc3c83a13946c6e342a36fcf2c960cc411c124b59526cb92cae576c83ee5805"
+    },
+    {
+      "declaration": "AppendixATheory.SelectedEdgeRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAEdges.lean",
+      "source_start_line": 106,
+      "slice_sha256": "18cfb25f4b60b38b866698aed323a9ec5ed4b2fafdb9ba6973ef0963f31d5930"
+    },
+    {
+      "declaration": "AppendixATheory.incidentBit",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMaster.lean",
+      "source_start_line": 11,
+      "slice_sha256": "3de537ca9c91d24cbefdd216f19f4e2e899820f5ff3d3479e366a585955c4afd"
+    },
+    {
+      "declaration": "AppendixATheory.incidentSum",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMaster.lean",
+      "source_start_line": 15,
+      "slice_sha256": "c69a1fdeb1851e8c331be98e78daca6399f08571efb88299a1e2f07e32e9b50d"
+    },
+    {
+      "declaration": "AppendixATheory.WRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMaster.lean",
+      "source_start_line": 55,
+      "slice_sha256": "e7d0d4ff3f2d04a18a1be39c126fe73e6d7fb57032e2cff5166e27f6b0df3ea5"
+    },
+    {
+      "declaration": "AppendixATheory.RepairedMasterRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMaster.lean",
+      "source_start_line": 139,
+      "slice_sha256": "da8c7bc7e6d5d12d05f43e0724c7e43e7496574f957ab4aaf3c417924fbade0d"
+    },
+    {
+      "declaration": "AppendixATheory.DeltaExclusiveRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelInterfaces.lean",
+      "source_start_line": 11,
+      "slice_sha256": "d37add4e5e09b1c5c401b9a40aab32d344f00b12a1b84b744561e8db2371ce2e"
+    },
+    {
+      "declaration": "AppendixATheory.FullDeltaRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelInterfaces.lean",
+      "source_start_line": 35,
+      "slice_sha256": "1b01692534e21f93e113261731a2e335c1909ef1de6ffabb7ea314f17d18d7f5"
+    },
+    {
+      "declaration": "AppendixATheory.LiteralAlphaRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelInterfaces.lean",
+      "source_start_line": 97,
+      "slice_sha256": "caddf8d66d5fa315d9e3f969a27b4454021b126fc0f8135097de68db095efd1a"
+    },
+    {
+      "declaration": "AppendixAPaths.NodupVertices",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 17,
+      "slice_sha256": "53c3d9813ad76cbf8933d088db8c17b15c67a7d2ce03d09d4fe9212723ae71b3"
+    },
+    {
+      "declaration": "AppendixAPaths.PathPredicate",
+      "kind": "def",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 19,
+      "slice_sha256": "e226cdde62fe2403b5b088e50a655e13745743fff48bc4f7cd3d8cf38fa5c832"
+    },
+    {
+      "declaration": "AppendixAPaths.pathPredicateDecidable",
+      "kind": "instance",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 24,
+      "slice_sha256": "13b1642ab3dc8d40d0cb23ba60b184ba281b865eaa4c84942cda832a51a35fd8"
+    },
+    {
+      "declaration": "AppendixAPaths.catalogue",
+      "kind": "def",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 29,
+      "slice_sha256": "86ed0c0817610daf66510519161a2a5951e92e4f353e5bc84a1111b69e4a6c33"
+    },
+    {
+      "declaration": "AppendixAPaths.Contains",
+      "kind": "def",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 38,
+      "slice_sha256": "d3c2cf3ae6c52387ae16431efcdf3bff6263d992f9570b00fb52eaffcdb09feb"
+    },
+    {
+      "declaration": "AppendixAPaths.interior",
+      "kind": "def",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 41,
+      "slice_sha256": "989128b69e9cf0c4f5a6601dbb15d240151b8e4472d4d1c2758013d929e84774"
+    },
+    {
+      "declaration": "AppendixAPaths.containsDecidable",
+      "kind": "instance",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 152,
+      "slice_sha256": "0ce2ee8ba5468341128f665597d28cde73fc6bb126aff505352a78dfb77e167c"
+    },
+    {
+      "declaration": "AppendixAPaths.connectedCheck",
+      "kind": "def",
+      "source": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 155,
+      "slice_sha256": "5d83aa929fc76c4e396469390792219a4a60b44f46ba519ad1914bcdff9997c0"
+    },
+    {
+      "declaration": "AppendixAPaths.selected",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 12,
+      "slice_sha256": "a34698907ca73f9207a1941c045e1b6850ae6fbff5f3e4dff5d246fe3c424e93"
+    },
+    {
+      "declaration": "AppendixAPaths.Gamma",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 14,
+      "slice_sha256": "206affaa514865798ea764a6b0085801d95e29baf20b2ad849f02978371cd1dd"
+    },
+    {
+      "declaration": "AppendixAPaths.gammaMass",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 16,
+      "slice_sha256": "9869ff7256467c8dda3d3435ff4bd078aa0cbf5b241299993a518afb2f1bd3a1"
+    },
+    {
+      "declaration": "AppendixAPaths.GammaRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 20,
+      "slice_sha256": "81e33d64329766e6cc9ae2b21c88ad680887a5e101a56ccd1dc8791946256ada"
+    },
+    {
+      "declaration": "AppendixAPaths.StaticPairRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 26,
+      "slice_sha256": "25882823665bd0b90712888798fc40092c10677c63806ae86e42748779554be2"
+    },
+    {
+      "declaration": "AppendixAPaths.SelectorRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 34,
+      "slice_sha256": "5b8383e7a7c56ed36e1dd45cda4b0e658b23aaef16766a7840f7fdfcfbb3f70f"
+    },
+    {
+      "declaration": "AppendixAPaths.LiteralUpperRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 236,
+      "slice_sha256": "f2e56270425bf242a2106a39524cd01ccd7f39c46caf8166b1ee98a1cb2f69c1"
+    },
+    {
+      "declaration": "AppendixAPaths.FullSelectorRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixASelectors.lean",
+      "source_start_line": 240,
+      "slice_sha256": "db696306333f641b6d13db164410de71b3bb1ed81f6e527f734ccfab6ebe2d8c"
+    },
+    {
+      "declaration": "AppendixATheory.FiberCut",
+      "kind": "structure",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 14,
+      "slice_sha256": "a49917bae9759cbd0743b77cbf2c3ca3f58821debe0d066eebc9c3f5ee53b816"
+    },
+    {
+      "declaration": "AppendixATheory.cutHolds",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 18,
+      "slice_sha256": "0f05dc71464530b691177f0cd5a0460e6473e870d61ece402310f927ab8a9020"
+    },
+    {
+      "declaration": "AppendixATheory.validCut",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 23,
+      "slice_sha256": "2a6c4c706f5f23a04622790e679f52549c52d9101e43651ac3b50c43d06fb667"
+    },
+    {
+      "declaration": "AppendixATheory.sourceCutRow",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 37,
+      "slice_sha256": "e2fe3fc8e697bb5bb1550bf75fe97a9fd960d3685b8e0cf17a6c3aaa2ca96f74"
+    },
+    {
+      "declaration": "AppendixATheory.historyHolds",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 59,
+      "slice_sha256": "668196e67e1e02520b7e5f5b4d391463818bc3872c7928cdd91f5a8db4172876"
+    },
+    {
+      "declaration": "AppendixATheory.masterPool",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 63,
+      "slice_sha256": "56663148a6378b852d76fa11f44a46dfd10703cfe786497da15f2712ca657bd4"
+    },
+    {
+      "declaration": "AppendixATheory.retainCut",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 69,
+      "slice_sha256": "bf74fb00eb38ab4a6755695ce3aee965e6aa6941936611bc00f611c5bfd59ba3"
+    },
+    {
+      "declaration": "AppendixATheory.rejectedCut",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 104,
+      "slice_sha256": "497d8afe063f4cd583f4a0f7794f6ab5848c64b87e73c3000a0b6fbae4781e22"
+    },
+    {
+      "declaration": "AppendixATheory.exactMin",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 129,
+      "slice_sha256": "11ddbcfbad50e4ad14e30867a33c3f63554e9292194f030beb1b346451bc4f3b"
+    },
+    {
+      "declaration": "AppendixATheory.ProcedureResult",
+      "kind": "structure",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 138,
+      "slice_sha256": "7caf58fd893cfb871ce702f4b384c3c55157b7ecbc14a9da31713f06cece50c4"
+    },
+    {
+      "declaration": "AppendixATheory.cutRun",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 143,
+      "slice_sha256": "8e7bb92d10a65d8a357b66135faf40d4f3570f896ea97c44e803d9dcc54834d9"
+    },
+    {
+      "declaration": "AppendixATheory.AnswerCorrect",
+      "kind": "def",
+      "source": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 159,
+      "slice_sha256": "322f50226cb745fc7e6048ceceda85626e186fe73d6d35c573862f234a218f38"
+    },
+    {
+      "declaration": "AppendixATheory.allFiberCheck",
+      "kind": "def",
+      "source": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 13,
+      "slice_sha256": "2dcee8f3166c523d58267348e024a6a1d769b22f42d3651a20be4bd2610f1bfd"
+    },
+    {
+      "declaration": "AppendixATheory.allFiberCheck_eq_true_iff",
+      "kind": "support",
+      "source": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 16,
+      "slice_sha256": "7a52d83c7ad6376ff50a9f8d37b46a64f2277383ce737802d38771b11546c4f4"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding",
+      "kind": "def",
+      "source": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 21,
+      "slice_sha256": "cc31d32a5b19c901f1e02f6b738f65e18334b1e901d800685f31c2423eab9083"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_terminal",
+      "kind": "support",
+      "source": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 57,
+      "slice_sha256": "dfbae18628358dc0f5b59541fa6d3c643b141ffd840a2239cff65d0986a9dd2e"
+    },
+    {
+      "declaration": "AppendixATheory.FiberGamma",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 16,
+      "slice_sha256": "9efe77bffb005d5263baf1504774a55b329a9ae22f327b2341d43a03bcf0cd05"
+    },
+    {
+      "declaration": "AppendixATheory.MonolithicRows",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 18,
+      "slice_sha256": "6af6580da1979c5e489a2bf8d81b5ac7de0418bf6df20d40bc9167d13e019280"
+    },
+    {
+      "declaration": "AppendixATheory.totalSize",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 41,
+      "slice_sha256": "0dcf89b17157a6c896a672e47567a8441f8a01684b3e79bbc6ae28da7fe2ece0"
+    },
+    {
+      "declaration": "AppendixATheory.MonolithicOptimal",
+      "kind": "def",
+      "source": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 50,
+      "slice_sha256": "2e75ee92363368b3cad4a45c5b8726ca3e973ebd5d91321eb9e3babba3d2f5a4"
+    },
+    {
+      "declaration": "AppendixATheory.reversedPhysical",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelControls.lean",
+      "source_start_line": 69,
+      "slice_sha256": "16f75f093c6dad03639715f249caef8ef1c8aea27068f6dbd186ab26a32e653e"
+    },
+    {
+      "declaration": "AppendixATheory.twoLogical",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelControls.lean",
+      "source_start_line": 70,
+      "slice_sha256": "f766a64103fbf9491e932559826a7818270169d8d4b8d05d0a5172cd16c80292"
+    },
+    {
+      "declaration": "AppendixATheory.twoEdges",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelControls.lean",
+      "source_start_line": 105,
+      "slice_sha256": "b0207e6d86e5d1dd6eb3c3a6add78552748ba11df2637beffd0550e90cf7f1da"
+    },
+    {
+      "declaration": "AppendixATheory.allOneFiber",
+      "kind": "def",
+      "source": "lean-modern/AppendixAModelControls.lean",
+      "source_start_line": 106,
+      "slice_sha256": "dc782f098be77ac9764bad6b2146435bdca4a0f313b1c33e9a29fac47ce38a4d"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_terminal.match_1",
+      "kind": "abbrev",
+      "source": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 57,
+      "source_owner": "AppendixATheory.solveEmbedding_terminal",
+      "actual_complete_print_sha256": "9404bf6ad2b200600222f6e66ec00dcdddb8962d3002172fd5e10ec83d3d000c",
+      "role": "Actual complete generic Sort-polymorphic source matcher, all none/some branches retained; full computational TYPE/VALUE, universe and metadata checks mandatory; never a proposition/body exemption"
+    }
+  ],
+  "theorem_mappings": [
+    {
+      "source": "AppendixAPaths.connectedCheck_eq_true_iff",
+      "lean": "AppendixAPaths.palomar_connectedCheck_eq_true_iff",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAPaths.lean",
+      "source_start_line": 159,
+      "signature_sha256": "5738c5cd724190d12729d81964e32ff8010e2d7a716e63a070d6f2b5c2517d40",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.allFiberCheck_eq_true_iff",
+      "lean": "AppendixATheory.palomar_allFiberCheck_eq_true_iff",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 16,
+      "signature_sha256": "712b1268d2b2be67b546bbef25207f0f38ccff504c12a847d574ea1d1da9886a",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.cutHolds_iff_sourceCutRow",
+      "lean": "AppendixATheory.palomar_cutHolds_iff_sourceCutRow",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 42,
+      "signature_sha256": "96c2e385229e0b0a95e2852bc3fe46877dbf36462e55bb236bdd192748be19fc",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.rejectedCut_valid",
+      "lean": "AppendixATheory.palomar_rejectedCut_valid",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 109,
+      "signature_sha256": "93fa29f8f366ef67e4d199d6c88790b201e5f2026ecb6ed972720f32aed0ab48",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.retainCut_card_lt",
+      "lean": "AppendixATheory.palomar_retainCut_card_lt",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 121,
+      "signature_sha256": "9db75139bab21d44ad923d343be0410b4fd2836d8abb94cdd4e1c19d221c4436",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.cutRun_correct",
+      "lean": "AppendixATheory.palomar_cutRun_correct",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixACutProcedure.lean",
+      "source_start_line": 164,
+      "signature_sha256": "0359279630904952a7cd01b71028dd54321acabf0f15923d415dd95860c9add0",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.masterPool_iff_source_rows",
+      "lean": "AppendixATheory.palomar_masterPool_iff_source_rows",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 79,
+      "signature_sha256": "6c283d80a2545db57bfd1d50f3bf8bd254db5d2f8cfc887c5b21824fbcc6cad9",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_correct",
+      "lean": "AppendixATheory.palomar_solveEmbedding_correct",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 26,
+      "signature_sha256": "102dfcc3943d101b58cad8463e0b47a01c5d1d889b61e7d0e54a8fef60222e90",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_none_iff",
+      "lean": "AppendixATheory.palomar_solveEmbedding_none_iff",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 39,
+      "signature_sha256": "9fe58da0438dea24d3f2a04efe9185d5c2cdedff3eddbebc9b6de26681a6a4ef",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_some_optimal",
+      "lean": "AppendixATheory.palomar_solveEmbedding_some_optimal",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 50,
+      "signature_sha256": "df8f1a1a748ceb3b3de80bdc5dcb8aefed2e12d315baade0946e12fd189c4498",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_terminal",
+      "lean": "AppendixATheory.palomar_solveEmbedding_terminal",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 57,
+      "signature_sha256": "7569638de13c5dc0b4d4a613652e7ae9c928c22f7dd2ea575983fa87caa80ddc",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_history_preserves",
+      "lean": "AppendixATheory.palomar_solveEmbedding_history_preserves",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 65,
+      "signature_sha256": "5214ee9583576a97fb31234aa7ce02b599decadb60945606ba5ec218c78ce965",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_rejection_bound",
+      "lean": "AppendixATheory.palomar_solveEmbedding_rejection_bound",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 80,
+      "signature_sha256": "c993d6ebc9a085b70752daf686466c714024efeb8968dcda60ee9ca2c29abe88",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.solveEmbedding_full_cap_none_iff",
+      "lean": "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedure.lean",
+      "source_start_line": 95,
+      "signature_sha256": "cad727394859b4def21614d6831a2502bfb47814f6882902232ec28b25a03014",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.returned_monolithic_optimum",
+      "lean": "AppendixATheory.palomar_returned_monolithic_optimum",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 92,
+      "signature_sha256": "69a233156cd7ed2fce75f891ae5f0674c2b03f1b502d673c14f67d2224668746",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.returned_none_iff_monolithic_infeasible",
+      "lean": "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAMonolithic.lean",
+      "source_start_line": 98,
+      "signature_sha256": "360e80a46acf61d9e97d138847d39dfbb23fa0b7fd2905008a32f1376c987198",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "main finite family component"
+    },
+    {
+      "source": "AppendixATheory.exactMin_singleton",
+      "lean": "AppendixATheory.palomar_exactMin_singleton",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 11,
+      "signature_sha256": "f178e3bc10daf070c2e1d8f87ea6b9c3bf5ffd220cdd7de8d5428dc5084b02e5",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.singleton_rejection_control",
+      "lean": "AppendixATheory.palomar_singleton_rejection_control",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 15,
+      "signature_sha256": "756d74c0f65e1362a187b87a3d16baf912fb22e459bc056ade2e07e10463500e",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.disconnected_checker_rejects",
+      "lean": "AppendixATheory.palomar_disconnected_checker_rejects",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 25,
+      "signature_sha256": "356436fd40e3a2ae8459aa6905ff33ee0c0f54aec57f1ec5fbd404ffa1f8a2ce",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.disconnected_actual_one_rejection",
+      "lean": "AppendixATheory.palomar_disconnected_actual_one_rejection",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 32,
+      "signature_sha256": "3287a04a920ca58ca6fea3cd2a528a44d60e9c525a2fd88bffe0db082aad5ac6",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.reversed_procedure_optimum",
+      "lean": "AppendixATheory.palomar_reversed_procedure_optimum",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 42,
+      "signature_sha256": "ff2100efda27714e6ed03346e9160d219132621e5ec0bcc368c7512b9cc60780",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.empty_logical_procedure",
+      "lean": "AppendixATheory.palomar_empty_logical_procedure",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 55,
+      "signature_sha256": "1f9f5e10abab55e6a9e4686447d57b837616bf71c38575f7fcf85c0fe8951008",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.zero_cap_procedure",
+      "lean": "AppendixATheory.palomar_zero_cap_procedure",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 64,
+      "signature_sha256": "45202a09c6e39af40fd2121d328ac6c48b46a464ea9a8867e36cacc5a4c7bbcf",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    },
+    {
+      "source": "AppendixATheory.impossible_size_procedure",
+      "lean": "AppendixATheory.palomar_impossible_size_procedure",
+      "module": "Solution",
+      "source_file": "lean-modern/AppendixAProcedureControls.lean",
+      "source_start_line": 70,
+      "signature_sha256": "f3f939448de22ae474dbf01f4fe0889a20046ebc9926f930e54f9377a8adefdf",
+      "note": "Complete accepted source interface; one component of the scoped family.",
+      "status": "exact source alias",
+      "role": "support/control component"
+    }
+  ],
+  "source_archive": {
+    "local_reference": ".usage/exports/project-s289/proof-sources-lean-4.35.tar.gz",
+    "sha256": "e737a06098a579abc4d1186ca6237d3b91f29bd57e8c52cb15a0a5906184ca81",
+    "url": "https://bernalde.github.io/thesis_ai_remake/downloads/proof-sources-lean-4.35.tar.gz"
+  },
+  "no_canonical_mutation": true,
+  "certificates": [
+    {
+      "path": "formal/APPA-certificate.md",
+      "sha256": "442309989c4b2acf31b37589fbcef0ae8da7964dfcf6facbad4993ba5821499c"
+    },
+    {
+      "path": "formal/APPA-embedding-theory-certificate.md",
+      "sha256": "565011499f824e70da6630c76d75f3af63f8b6b4141370862cffffa859335fa2"
+    }
+  ],
+  "native_dependency_selection": {
+    "cache_sha256": "ea6654461fde78733855375163407dd45b73ab98bac8f6686ef993f95358d30c",
+    "basis": "Accepted native type/definition/constructor constant references, with source-position identities. Theorem proof dependencies are checked in Solution, not assumed as opaque axioms.",
+    "generated_constant_owner_references": {
+      "AppendixATheory.ProcedureResult.answer": "AppendixATheory.ProcedureResult",
+      "AppendixATheory.FiberCut.rejected": "AppendixATheory.FiberCut",
+      "AppendixATheory.FiberCut.index": "AppendixATheory.FiberCut",
+      "AppendixAPaths.containsDecidable._proof_1": "AppendixAPaths.containsDecidable",
+      "AppendixATheory.cutRun._f": "AppendixATheory.cutRun",
+      "AppendixATheory.cutRun.match_1": "AppendixATheory.cutRun",
+      "AppendixATheory.ProcedureResult.steps": "AppendixATheory.ProcedureResult",
+      "AppendixATheory.ProcedureResult.mk": "AppendixATheory.ProcedureResult",
+      "AppendixATheory.ProcedureResult.history": "AppendixATheory.ProcedureResult",
+      "AppendixATheory.exactMin._proof_1": "AppendixATheory.exactMin",
+      "AppendixATheory.FiberCut.mk": "AppendixATheory.FiberCut",
+      "AppendixATheory.rejectedCut._proof_1": "AppendixATheory.rejectedCut",
+      "AppendixATheory.twoLogical._proof_1": "AppendixATheory.twoLogical",
+      "AppendixATheory.reversedPhysical._proof_1": "AppendixATheory.reversedPhysical",
+      "AppendixATheory.twoEdges._proof_1": "AppendixATheory.twoEdges",
+      "AppendixAPaths.StaticPairRows._proof_1": "AppendixAPaths.StaticPairRows",
+      "AppendixATheory.solveEmbedding_terminal.match_1": "AppendixATheory.solveEmbedding_terminal",
+      "AppendixATheory.AnswerCorrect.match_1": "AppendixATheory.AnswerCorrect"
+    }
+  },
+  "full_source_command_inventory": [
+    {
+      "declaration": "Chapter10.bit",
+      "module": "Chapter10",
+      "kind": "def",
+      "source_start_line": 16,
+      "source_end_line": 16,
+      "source_command_sha256": "00103ed9db71ebc6dcc21258af6f8c49a287c3b6a8b56347329494c954816105",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixA.adjacent",
+      "module": "AppendixA",
+      "kind": "def",
+      "source_start_line": 13,
+      "source_end_line": 14,
+      "source_command_sha256": "c93f08e2785cede80b1ef93e2ac23daa46906c5a3666ef2600bd02e5536de7c9",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixA.fiberStep",
+      "module": "AppendixA",
+      "kind": "def",
+      "source_start_line": 16,
+      "source_end_line": 17,
+      "source_command_sha256": "565cb78bd91062a4d8ddd33e84bf5c7666377d9f1a9405f01d788666052d2a1a",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixA.connected",
+      "module": "AppendixA",
+      "kind": "def",
+      "source_start_line": 19,
+      "source_end_line": 20,
+      "source_command_sha256": "baa458ca39ce4954dd5d45e4fce5c35669eded3d1504c58f0f039a7fad31350f",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixA.boundary",
+      "module": "AppendixA",
+      "kind": "def",
+      "source_start_line": 22,
+      "source_end_line": 24,
+      "source_command_sha256": "69c7341d7f6a7dd63c7dedf9590978ebc975aa9adf94223a737d32572f1a2a24",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.Alpha",
+      "module": "AppendixAModel",
+      "kind": "abbrev",
+      "source_start_line": 13,
+      "source_end_line": 13,
+      "source_command_sha256": "7484f3cc6e73eaab3a9e1e33abc501efe7e848de5c3b21160afe9042d9b4c22d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.fiber",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 15,
+      "source_end_line": 16,
+      "source_command_sha256": "4b0b673a89f6fd2315326de8cde8429d1865d815a294eab4168011caf96d30dd",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.RowBounds",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 21,
+      "source_end_line": 23,
+      "source_command_sha256": "3ce394b9592a550cd55a4be8c73dbe78f048ef053ce8623159158e55a1951037",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.EdgeCoverage",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 25,
+      "source_end_line": 28,
+      "source_command_sha256": "efb8a8d8758645afbd0740d51067d52c6da5ba7f74c5790a0c507561add64975",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.NeighborRows",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 30,
+      "source_end_line": 32,
+      "source_command_sha256": "581f90c69ea9311bd1258766f708273048f41ab3c38b1b46d42803c315504939",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.RelaxedMaster",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 34,
+      "source_end_line": 36,
+      "source_command_sha256": "b15b63505e58692e17036c772c66f908facbf1d263047330cb8f70842ab867de",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.Embedding",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 38,
+      "source_end_line": 41,
+      "source_command_sha256": "d58a530261c601ee3c6fc436db064f10f35eead8fc258880c58764ff9b9c6c65",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.footprint",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 43,
+      "source_end_line": 44,
+      "source_command_sha256": "e77b2c0fcca7b378febcddaddeef308acfa25e873ad4689f8b2b337279474b1a",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.LoopFree",
+      "module": "AppendixAModel",
+      "kind": "def",
+      "source_start_line": 46,
+      "source_end_line": 47,
+      "source_command_sha256": "8243c22ddd642112b1eadfe45044d57b4dd0d044c3a4e845ed4aa6db6956f2af",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.OrientedEdge",
+      "module": "AppendixAEdges",
+      "kind": "abbrev",
+      "source_start_line": 11,
+      "source_end_line": 11,
+      "source_command_sha256": "2541aba558fab91e1ba97bcf3dece1ee1a99c573a40d3e5d060c83904e760de2",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.edgeOptions",
+      "module": "AppendixAEdges",
+      "kind": "def",
+      "source_start_line": 13,
+      "source_end_line": 14,
+      "source_command_sha256": "095283858d0124d583db7df670956f8ffbdf8cbb0d44cfbb31bea4156aa45be5",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.firstEnd",
+      "module": "AppendixAEdges",
+      "kind": "def",
+      "source_start_line": 16,
+      "source_end_line": 16,
+      "source_command_sha256": "6b030fd44c772722674299e0a24d968170638c23b5a46a18efd70e3d93a49e18",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.secondEnd",
+      "module": "AppendixAEdges",
+      "kind": "def",
+      "source_start_line": 17,
+      "source_end_line": 17,
+      "source_command_sha256": "5b4ec483e63ecb6dbba409b4d966b05c639f9319cd9384b305350e4c93c6c97b",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.ProductRows",
+      "module": "AppendixAEdges",
+      "kind": "def",
+      "source_start_line": 68,
+      "source_end_line": 70,
+      "source_command_sha256": "b18062df41fdb667594c325572fb33e8b2f3c5e11dd50ad486957df9cc18f44b",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.EdgeAux",
+      "module": "AppendixAEdges",
+      "kind": "abbrev",
+      "source_start_line": 75,
+      "source_end_line": 75,
+      "source_command_sha256": "6705fd41475dd88288df7e83fc35480edb77e316ff26e64fd2023257f0af94c9",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.DeltaRows",
+      "module": "AppendixAEdges",
+      "kind": "def",
+      "source_start_line": 77,
+      "source_end_line": 81,
+      "source_command_sha256": "3dc3c83a13946c6e342a36fcf2c960cc411c124b59526cb92cae576c83ee5805",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.SelectedEdgeRows",
+      "module": "AppendixAEdges",
+      "kind": "def",
+      "source_start_line": 106,
+      "source_end_line": 111,
+      "source_command_sha256": "18cfb25f4b60b38b866698aed323a9ec5ed4b2fafdb9ba6973ef0963f31d5930",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.incidentBit",
+      "module": "AppendixAMaster",
+      "kind": "def",
+      "source_start_line": 11,
+      "source_end_line": 13,
+      "source_command_sha256": "3de537ca9c91d24cbefdd216f19f4e2e899820f5ff3d3479e366a585955c4afd",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.incidentSum",
+      "module": "AppendixAMaster",
+      "kind": "def",
+      "source_start_line": 15,
+      "source_end_line": 17,
+      "source_command_sha256": "c69a1fdeb1851e8c331be98e78daca6399f08571efb88299a1e2f07e32e9b50d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.WRows",
+      "module": "AppendixAMaster",
+      "kind": "def",
+      "source_start_line": 55,
+      "source_end_line": 59,
+      "source_command_sha256": "e7d0d4ff3f2d04a18a1be39c126fe73e6d7fb57032e2cff5166e27f6b0df3ea5",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.RepairedMasterRows",
+      "module": "AppendixAMaster",
+      "kind": "def",
+      "source_start_line": 139,
+      "source_end_line": 142,
+      "source_command_sha256": "da8c7bc7e6d5d12d05f43e0724c7e43e7496574f957ab4aaf3c417924fbade0d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.DeltaExclusiveRows",
+      "module": "AppendixAModelInterfaces",
+      "kind": "def",
+      "source_start_line": 11,
+      "source_end_line": 14,
+      "source_command_sha256": "d37add4e5e09b1c5c401b9a40aab32d344f00b12a1b84b744561e8db2371ce2e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.FullDeltaRows",
+      "module": "AppendixAModelInterfaces",
+      "kind": "def",
+      "source_start_line": 35,
+      "source_end_line": 37,
+      "source_command_sha256": "1b01692534e21f93e113261731a2e335c1909ef1de6ffabb7ea314f17d18d7f5",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.LiteralAlphaRows",
+      "module": "AppendixAModelInterfaces",
+      "kind": "def",
+      "source_start_line": 97,
+      "source_end_line": 100,
+      "source_command_sha256": "caddf8d66d5fa315d9e3f969a27b4454021b126fc0f8135097de68db095efd1a",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.NodupVertices",
+      "module": "AppendixAPaths",
+      "kind": "abbrev",
+      "source_start_line": 17,
+      "source_end_line": 17,
+      "source_command_sha256": "53c3d9813ad76cbf8933d088db8c17b15c67a7d2ce03d09d4fe9212723ae71b3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.PathPredicate",
+      "module": "AppendixAPaths",
+      "kind": "def",
+      "source_start_line": 19,
+      "source_end_line": 22,
+      "source_command_sha256": "e226cdde62fe2403b5b088e50a655e13745743fff48bc4f7cd3d8cf38fa5c832",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.pathPredicateDecidable",
+      "module": "AppendixAPaths",
+      "kind": "instance",
+      "source_start_line": 24,
+      "source_end_line": 27,
+      "source_command_sha256": "13b1642ab3dc8d40d0cb23ba60b184ba281b865eaa4c84942cda832a51a35fd8",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.catalogue",
+      "module": "AppendixAPaths",
+      "kind": "def",
+      "source_start_line": 29,
+      "source_end_line": 31,
+      "source_command_sha256": "86ed0c0817610daf66510519161a2a5951e92e4f353e5bc84a1111b69e4a6c33",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.Contains",
+      "module": "AppendixAPaths",
+      "kind": "def",
+      "source_start_line": 38,
+      "source_end_line": 39,
+      "source_command_sha256": "d3c2cf3ae6c52387ae16431efcdf3bff6263d992f9570b00fb52eaffcdb09feb",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.interior",
+      "module": "AppendixAPaths",
+      "kind": "def",
+      "source_start_line": 41,
+      "source_end_line": 42,
+      "source_command_sha256": "989128b69e9cf0c4f5a6601dbb15d240151b8e4472d4d1c2758013d929e84774",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.containsDecidable",
+      "module": "AppendixAPaths",
+      "kind": "instance",
+      "source_start_line": 152,
+      "source_end_line": 153,
+      "source_command_sha256": "0ce2ee8ba5468341128f665597d28cde73fc6bb126aff505352a78dfb77e167c",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.connectedCheck",
+      "module": "AppendixAPaths",
+      "kind": "def",
+      "source_start_line": 155,
+      "source_end_line": 157,
+      "source_command_sha256": "5d83aa929fc76c4e396469390792219a4a60b44f46ba519ad1914bcdff9997c0",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.connectedCheck_eq_true_iff",
+      "module": "AppendixAPaths",
+      "kind": "theorem",
+      "source_start_line": 159,
+      "source_end_line": 170,
+      "source_command_sha256": "2944e6252a9cbfaf24a462cb331d59c780f9596f9ad0355ccbec2eac8711203d",
+      "full_type_sha256": "5738c5cd724190d12729d81964e32ff8010e2d7a716e63a070d6f2b5c2517d40",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixAPaths.selected",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 12,
+      "source_end_line": 12,
+      "source_command_sha256": "a34698907ca73f9207a1941c045e1b6850ae6fbff5f3e4dff5d246fe3c424e93",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.Gamma",
+      "module": "AppendixASelectors",
+      "kind": "abbrev",
+      "source_start_line": 14,
+      "source_end_line": 14,
+      "source_command_sha256": "206affaa514865798ea764a6b0085801d95e29baf20b2ad849f02978371cd1dd",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.gammaMass",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 16,
+      "source_end_line": 18,
+      "source_command_sha256": "9869ff7256467c8dda3d3435ff4bd078aa0cbf5b241299993a518afb2f1bd3a1",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.GammaRows",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 20,
+      "source_end_line": 24,
+      "source_command_sha256": "81e33d64329766e6cc9ae2b21c88ad680887a5e101a56ccd1dc8791946256ada",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.StaticPairRows",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 26,
+      "source_end_line": 32,
+      "source_command_sha256": "25882823665bd0b90712888798fc40092c10677c63806ae86e42748779554be2",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.SelectorRows",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 34,
+      "source_end_line": 35,
+      "source_command_sha256": "5b8383e7a7c56ed36e1dd45cda4b0e658b23aaef16766a7840f7fdfcfbb3f70f",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.LiteralUpperRows",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 236,
+      "source_end_line": 238,
+      "source_command_sha256": "f2e56270425bf242a2106a39524cd01ccd7f39c46caf8166b1ee98a1cb2f69c1",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixAPaths.FullSelectorRows",
+      "module": "AppendixASelectors",
+      "kind": "def",
+      "source_start_line": 240,
+      "source_end_line": 241,
+      "source_command_sha256": "db696306333f641b6d13db164410de71b3bb1ed81f6e527f734ccfab6ebe2d8c",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.FiberCut",
+      "module": "AppendixACutProcedure",
+      "kind": "structure",
+      "source_start_line": 14,
+      "source_end_line": 16,
+      "source_command_sha256": "a49917bae9759cbd0743b77cbf2c3ca3f58821debe0d066eebc9c3f5ee53b816",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.cutHolds",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 18,
+      "source_end_line": 21,
+      "source_command_sha256": "0f05dc71464530b691177f0cd5a0460e6473e870d61ece402310f927ab8a9020",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.validCut",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 23,
+      "source_end_line": 24,
+      "source_command_sha256": "2a6c4c706f5f23a04622790e679f52549c52d9101e43651ac3b50c43d06fb667",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.sourceCutRow",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 37,
+      "source_end_line": 40,
+      "source_command_sha256": "e2fe3fc8e697bb5bb1550bf75fe97a9fd960d3685b8e0cf17a6c3aaa2ca96f74",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.cutHolds_iff_sourceCutRow",
+      "module": "AppendixACutProcedure",
+      "kind": "theorem",
+      "source_start_line": 42,
+      "source_end_line": 57,
+      "source_command_sha256": "3ad45fa1419bf0618a238501254869f8b3196f925f2ffca0576945cc9ebf7722",
+      "full_type_sha256": "96c2e385229e0b0a95e2852bc3fe46877dbf36462e55bb236bdd192748be19fc",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.historyHolds",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 59,
+      "source_end_line": 61,
+      "source_command_sha256": "668196e67e1e02520b7e5f5b4d391463818bc3872c7928cdd91f5a8db4172876",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.masterPool",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 63,
+      "source_end_line": 67,
+      "source_command_sha256": "56663148a6378b852d76fa11f44a46dfd10703cfe786497da15f2712ca657bd4",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.retainCut",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 69,
+      "source_end_line": 72,
+      "source_command_sha256": "bf74fb00eb38ab4a6755695ce3aee965e6aa6941936611bc00f611c5bfd59ba3",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.rejectedCut",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 104,
+      "source_end_line": 107,
+      "source_command_sha256": "497d8afe063f4cd583f4a0f7794f6ab5848c64b87e73c3000a0b6fbae4781e22",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.rejectedCut_valid",
+      "module": "AppendixACutProcedure",
+      "kind": "theorem",
+      "source_start_line": 109,
+      "source_end_line": 111,
+      "source_command_sha256": "fc89e6f08e9e83202204ad31ce79555c6f81c5a58dcea3a9200fbb003ea01922",
+      "full_type_sha256": "93fa29f8f366ef67e4d199d6c88790b201e5f2026ecb6ed972720f32aed0ab48",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.retainCut_card_lt",
+      "module": "AppendixACutProcedure",
+      "kind": "theorem",
+      "source_start_line": 121,
+      "source_end_line": 127,
+      "source_command_sha256": "baa217e86aa1530546965b0c0243e34a20fb817ba8b096551056b61072767a69",
+      "full_type_sha256": "9db75139bab21d44ad923d343be0410b4fd2836d8abb94cdd4e1c19d221c4436",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.exactMin",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 129,
+      "source_end_line": 130,
+      "source_command_sha256": "11ddbcfbad50e4ad14e30867a33c3f63554e9292194f030beb1b346451bc4f3b",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.ProcedureResult",
+      "module": "AppendixACutProcedure",
+      "kind": "structure",
+      "source_start_line": 138,
+      "source_end_line": 141,
+      "source_command_sha256": "7caf58fd893cfb871ce702f4b384c3c55157b7ecbc14a9da31713f06cece50c4",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.cutRun",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 143,
+      "source_end_line": 157,
+      "source_command_sha256": "8e7bb92d10a65d8a357b66135faf40d4f3570f896ea97c44e803d9dcc54834d9",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.AnswerCorrect",
+      "module": "AppendixACutProcedure",
+      "kind": "def",
+      "source_start_line": 159,
+      "source_end_line": 162,
+      "source_command_sha256": "322f50226cb745fc7e6048ceceda85626e186fe73d6d35c573862f234a218f38",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.cutRun_correct",
+      "module": "AppendixACutProcedure",
+      "kind": "theorem",
+      "source_start_line": 164,
+      "source_end_line": 218,
+      "source_command_sha256": "384293b31632467672fc0154e56733322096482828fd0b07de953f9cd2402e49",
+      "full_type_sha256": "0359279630904952a7cd01b71028dd54321acabf0f15923d415dd95860c9add0",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.allFiberCheck",
+      "module": "AppendixAProcedure",
+      "kind": "def",
+      "source_start_line": 13,
+      "source_end_line": 14,
+      "source_command_sha256": "2dcee8f3166c523d58267348e024a6a1d769b22f42d3651a20be4bd2610f1bfd",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.allFiberCheck_eq_true_iff",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 16,
+      "source_end_line": 19,
+      "source_command_sha256": "4da4faaa3b4cda327bad48dd256591c39230e95fd2068f39314d15baaa04125e",
+      "full_type_sha256": "712b1268d2b2be67b546bbef25207f0f38ccff504c12a847d574ea1d1da9886a",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding",
+      "module": "AppendixAProcedure",
+      "kind": "def",
+      "source_start_line": 21,
+      "source_end_line": 24,
+      "source_command_sha256": "cc31d32a5b19c901f1e02f6b738f65e18334b1e901d800685f31c2423eab9083",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_correct",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 26,
+      "source_end_line": 37,
+      "source_command_sha256": "b44989927180a5e89638fa4c87f3a4ac066b6b20c935448b61fd8d22f2ee48ea",
+      "full_type_sha256": "102dfcc3943d101b58cad8463e0b47a01c5d1d889b61e7d0e54a8fef60222e90",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_none_iff",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 39,
+      "source_end_line": 48,
+      "source_command_sha256": "c331ee99c18e48c070759775fa6cd7d8b2eed373cdac8c804870cc7576950dec",
+      "full_type_sha256": "9fe58da0438dea24d3f2a04efe9185d5c2cdedff3eddbebc9b6de26681a6a4ef",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_some_optimal",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 50,
+      "source_end_line": 55,
+      "source_command_sha256": "3eb0ab4135a58ea7ae5167c07c196629e2b9e7817c6c642a56fd65dbf99f108f",
+      "full_type_sha256": "df8f1a1a748ceb3b3de80bdc5dcb8aefed2e12d315baade0946e12fd189c4498",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_terminal",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 57,
+      "source_end_line": 63,
+      "source_command_sha256": "f7c777c3fb7111c66896955a15fb882bee5fbf80f2e72c0f488ad31668a959d7",
+      "full_type_sha256": "7569638de13c5dc0b4d4a613652e7ae9c928c22f7dd2ea575983fa87caa80ddc",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_history_preserves",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 65,
+      "source_end_line": 72,
+      "source_command_sha256": "420505f3db42790b875c38a0bf41a9da01fbf7cb1b3332a10b1a23ee61569db1",
+      "full_type_sha256": "5214ee9583576a97fb31234aa7ce02b599decadb60945606ba5ec218c78ce965",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_rejection_bound",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 80,
+      "source_end_line": 83,
+      "source_command_sha256": "53d0b7aefb7efa38cfdade1349f5cd3f2be2cd5cf2db2fd51f7b8b5445b00ea3",
+      "full_type_sha256": "c993d6ebc9a085b70752daf686466c714024efeb8968dcda60ee9ca2c29abe88",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.solveEmbedding_full_cap_none_iff",
+      "module": "AppendixAProcedure",
+      "kind": "theorem",
+      "source_start_line": 95,
+      "source_end_line": 99,
+      "source_command_sha256": "247efda2849a914b102aa69c613d32ad1515bd34b77eb7e6fff8407472eb0cfc",
+      "full_type_sha256": "cad727394859b4def21614d6831a2502bfb47814f6882902232ec28b25a03014",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.FiberGamma",
+      "module": "AppendixAMonolithic",
+      "kind": "abbrev",
+      "source_start_line": 16,
+      "source_end_line": 16,
+      "source_command_sha256": "9efe77bffb005d5263baf1504774a55b329a9ae22f327b2341d43a03bcf0cd05",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.MonolithicRows",
+      "module": "AppendixAMonolithic",
+      "kind": "def",
+      "source_start_line": 18,
+      "source_end_line": 22,
+      "source_command_sha256": "6af6580da1979c5e489a2bf8d81b5ac7de0418bf6df20d40bc9167d13e019280",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.totalSize",
+      "module": "AppendixAMonolithic",
+      "kind": "def",
+      "source_start_line": 41,
+      "source_end_line": 41,
+      "source_command_sha256": "0dcf89b17157a6c896a672e47567a8441f8a01684b3e79bbc6ae28da7fe2ece0",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.MonolithicOptimal",
+      "module": "AppendixAMonolithic",
+      "kind": "def",
+      "source_start_line": 50,
+      "source_end_line": 53,
+      "source_command_sha256": "2e75ee92363368b3cad4a45c5b8726ca3e973ebd5d91321eb9e3babba3d2f5a4",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.masterPool_iff_source_rows",
+      "module": "AppendixAMonolithic",
+      "kind": "theorem",
+      "source_start_line": 79,
+      "source_end_line": 90,
+      "source_command_sha256": "4fa675586f6a9c20dbf3c129095434a872880d7f1aed9236b4b81ff75f96d18a",
+      "full_type_sha256": "6c283d80a2545db57bfd1d50f3bf8bd254db5d2f8cfc887c5b21824fbcc6cad9",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.returned_monolithic_optimum",
+      "module": "AppendixAMonolithic",
+      "kind": "theorem",
+      "source_start_line": 92,
+      "source_end_line": 96,
+      "source_command_sha256": "073a205ea52843e8a02ecb5f66faeaaf33dd60db1f907b35d5139ee06be126f0",
+      "full_type_sha256": "69a233156cd7ed2fce75f891ae5f0674c2b03f1b502d673c14f67d2224668746",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.returned_none_iff_monolithic_infeasible",
+      "module": "AppendixAMonolithic",
+      "kind": "theorem",
+      "source_start_line": 98,
+      "source_end_line": 101,
+      "source_command_sha256": "f7ae8f92bc4a412aeb3e786054e304cf41884a837143016d6e6ccc74d61932f4",
+      "full_type_sha256": "360e80a46acf61d9e97d138847d39dfbb23fa0b7fd2905008a32f1376c987198",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.reversedPhysical",
+      "module": "AppendixAModelControls",
+      "kind": "def",
+      "source_start_line": 69,
+      "source_end_line": 69,
+      "source_command_sha256": "16f75f093c6dad03639715f249caef8ef1c8aea27068f6dbd186ab26a32e653e",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.twoLogical",
+      "module": "AppendixAModelControls",
+      "kind": "def",
+      "source_start_line": 70,
+      "source_end_line": 70,
+      "source_command_sha256": "f766a64103fbf9491e932559826a7818270169d8d4b8d05d0a5172cd16c80292",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.twoEdges",
+      "module": "AppendixAModelControls",
+      "kind": "def",
+      "source_start_line": 105,
+      "source_end_line": 105,
+      "source_command_sha256": "b0207e6d86e5d1dd6eb3c3a6add78552748ba11df2637beffd0550e90cf7f1da",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.allOneFiber",
+      "module": "AppendixAModelControls",
+      "kind": "def",
+      "source_start_line": 106,
+      "source_end_line": 106,
+      "source_command_sha256": "dc782f098be77ac9764bad6b2146435bdca4a0f313b1c33e9a29fac47ce38a4d",
+      "full_type_sha256": null,
+      "role": "genuine definition"
+    },
+    {
+      "declaration": "AppendixATheory.exactMin_singleton",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 11,
+      "source_end_line": 13,
+      "source_command_sha256": "8b0ec8ccab4a0c6f8e9b56348316db99916e7d40dfef31085e4d7e5187ec8637",
+      "full_type_sha256": "f178e3bc10daf070c2e1d8f87ea6b9c3bf5ffd220cdd7de8d5428dc5084b02e5",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.singleton_rejection_control",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 15,
+      "source_end_line": 23,
+      "source_command_sha256": "51dccb057dc94c59f713db71adccfc86b0e684944812d5d2f5cc528d8ce53c77",
+      "full_type_sha256": "756d74c0f65e1362a187b87a3d16baf912fb22e459bc056ade2e07e10463500e",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.disconnected_checker_rejects",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 25,
+      "source_end_line": 30,
+      "source_command_sha256": "ee173dbcec8e0d2037b242845529f9614cbaac37ca944e917525d452383c32bb",
+      "full_type_sha256": "356436fd40e3a2ae8459aa6905ff33ee0c0f54aec57f1ec5fbd404ffa1f8a2ce",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.disconnected_actual_one_rejection",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 32,
+      "source_end_line": 40,
+      "source_command_sha256": "674c503f17f027e46a8ca7a924d89b90f9ce47a740d2c864775807702fcbe3bf",
+      "full_type_sha256": "3287a04a920ca58ca6fea3cd2a528a44d60e9c525a2fd88bffe0db082aad5ac6",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.reversed_procedure_optimum",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 42,
+      "source_end_line": 53,
+      "source_command_sha256": "d5641c38204000c01fabc6ae848987db34487373a0b1a7575db97714bfa00d79",
+      "full_type_sha256": "ff2100efda27714e6ed03346e9160d219132621e5ec0bcc368c7512b9cc60780",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.empty_logical_procedure",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 55,
+      "source_end_line": 62,
+      "source_command_sha256": "da7ddd1b920e8d3a96c96ad0f063cff9df5dd64f797c08311b259550773cbdcf",
+      "full_type_sha256": "1f9f5e10abab55e6a9e4686447d57b837616bf71c38575f7fcf85c0fe8951008",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.zero_cap_procedure",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 64,
+      "source_end_line": 68,
+      "source_command_sha256": "144759d63c8171f994568740916873963cfe56e2496e1b912e638980955377bf",
+      "full_type_sha256": "45202a09c6e39af40fd2121d328ac6c48b46a464ea9a8867e36cacc5a4c7bbcf",
+      "role": "main"
+    },
+    {
+      "declaration": "AppendixATheory.impossible_size_procedure",
+      "module": "AppendixAProcedureControls",
+      "kind": "theorem",
+      "source_start_line": 70,
+      "source_end_line": 75,
+      "source_command_sha256": "ae7d9299284d768bf479641f8a069b4023e759581ba7816889520d9816798855",
+      "full_type_sha256": "f3f939448de22ae474dbf01f4fe0889a20046ebc9926f930e54f9377a8adefdf",
+      "role": "main"
+    }
+  ],
+  "proof_support_target_count": 2,
+  "formatting_policy": "Copied canonical source bytes and original full command/header provenance remain exact. The terminal ordinary support and both aliases use complete actual compiler-printed canonical type text; the independent surface explicitly supplies the full generic Sort matcher with all none/some branches. Original Challenge token/indentation identity is not claimed for this representation. Native full TYPE/VALUE/universe/metadata alpha-equality and the genuine standard-axiom/three-kernel route are distinct from source-byte or serialized-expression-byte identity. No source theorem/proof, data, motive, normalizer, environment, target, pin or checker was weakened or changed.",
+  "complete_support_component_aliases": [
+    "AppendixATheory.palomar_disconnected_actual_one_rejection",
+    "AppendixATheory.palomar_disconnected_checker_rejects",
+    "AppendixATheory.palomar_empty_logical_procedure",
+    "AppendixATheory.palomar_exactMin_singleton",
+    "AppendixATheory.palomar_impossible_size_procedure",
+    "AppendixATheory.palomar_reversed_procedure_optimum",
+    "AppendixATheory.palomar_singleton_rejection_control",
+    "AppendixATheory.palomar_zero_cap_procedure"
+  ],
+  "research_main_component_count": 16,
+  "support_component_alias_count": 8,
+  "original_project_docstrings": [
+    {
+      "source_declaration": "AppendixATheory.ProcedureResult",
+      "docstring_sha256": "b57983c8efc16e5aaed4f8ae4989e45518f352788fa98e7713395b981a72b449",
+      "original_docstring": "/-- One recursive execution records all cuts, including those present initially.\n`steps` counts rejected master assignments, not numerical solver calls. -/"
+    }
+  ],
+  "component_interfaces_not_research_counts": true,
+  "anonymous_instance_expansion_provenance": [],
+  "exact_canonical_terminal_statement_representation": {
+    "source": "AppendixATheory.solveEmbedding_terminal",
+    "actual_print": ".usage/exports/project-s290/verification/appa-procedure-c2-diag1/002-diagnostic-audit.stdout.txt",
+    "actual_print_sha256": "ecda2945a91139e550b35b593580327d6b38af3042a27154280107bb543caba5",
+    "actual_print_input_sha256": "fd19676a9a91f40cfed4fd152da4194da809e73728f137692e8252ff4a7bf65b",
+    "original_source_header_and_proof_changed": false,
+    "new_data_motive_restriction_normalizer_or_checker_exemption": false,
+    "independent_original_header_expansion": "The literal source support type reused AnswerCorrect.match_1 in the one-file independent context; add the actual full canonical solveEmbedding_terminal.match_1 computation and spell the complete printed canonical support type as well. No branch/formula/motive/hypothesis is omitted or restricted.",
+    "diagnostic2_failed_inputs": ".usage/exports/project-s290/appa-notes/procedure-cycle02-diag02-failed-inputs",
+    "complete_renamed_theorem_header_sha256": "234537b1eebc4a06ffa0d7bfd1c2107ce761e9a4aa27e90907154c33e45755ce",
+    "renamed_header_unicode_characters": 1318,
+    "renamed_header_utf8_bytes": 1320,
+    "header_byte_convention": [
+      "Read actual_print as UTF-8; match first line ^theorem AppendixATheory.solveEmbedding_terminal\\s*:",
+      "From that match.start(), split at first newline followed by <not imported>; rstrip() the prefix; it ends in :=.",
+      "Remove final two characters :=, rstrip(), replace first 'theorem AppendixATheory.solveEmbedding_terminal' with 'theorem palomar_solveEmbedding_terminal'.",
+      "SHA-256 of UTF-8 bytes of that entire renamed theorem header, including theorem keyword and renamed declaration name; not a type-only slice."
+    ],
+    "reason": "Both aliases spell the complete actual compiler-printed canonical terminal type, with every binder and both none/some branches. The independent support explicitly supplies the full canonical generic Sort matcher as its own normal computational declaration; it does not rely on the literal original theorem header generating that name. All computational TYPE/VALUE/universe/metadata and selected proposition type/standard-axiom/genuine three-kernel checks remain required and actually passed."
+  },
+  "historical_preparation_status": "source-only exact correspondence; factual verification stage in VERIFICATION.json",
+  "current_package_status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "current_evidence": "VERIFICATION.json; historical source acceptance and current packet checks are distinct.",
+  "historical_preparation_exact_canonical_terminal_statement_representation": {
+    "source": "AppendixATheory.solveEmbedding_terminal",
+    "actual_print": ".usage/exports/project-s290/verification/appa-procedure-c2-diag1/002-diagnostic-audit.stdout.txt",
+    "actual_print_sha256": "ecda2945a91139e550b35b593580327d6b38af3042a27154280107bb543caba5",
+    "actual_print_input_sha256": "fd19676a9a91f40cfed4fd152da4194da809e73728f137692e8252ff4a7bf65b",
+    "complete_printed_canonical_type_sha256": "234537b1eebc4a06ffa0d7bfd1c2107ce761e9a4aa27e90907154c33e45755ce",
+    "reason": "The source terminal statement and its raw match alias elaborated to differently named computational matchers. Both aliases now spell the actual complete printed canonical type. The independent original terminal support header still generates the same full generic Sort matcher, with all none/some branches and recursive native computational equality mandatory.",
+    "original_source_header_and_proof_changed": false,
+    "new_data_motive_restriction_normalizer_or_checker_exemption": false,
+    "independent_original_header_expansion": "The literal source support type reused AnswerCorrect.match_1 in the one-file independent context; add the actual full canonical solveEmbedding_terminal.match_1 computation and spell the complete printed canonical support type as well. No branch/formula/motive/hypothesis is omitted or restricted.",
+    "diagnostic2_failed_inputs": ".usage/exports/project-s290/appa-notes/procedure-cycle02-diag02-failed-inputs"
+  },
+  "historical_preparation_formatting_policy": "Every original definition/type token and body indentation retained. If the full combined family exceeded1000lines, only empty lines were removed where needed to meet the cap; no hypothesis, conclusion, row, case or computational body omitted."
+}

@@ -1,0 +1,15 @@
+> Current local stage: Completed local compilation, every selected axiom census and genuine sandboxed Comparator with Lean, NanoDa and con-ron passed. Independent bounded source/package review returned ACCEPT_SCOPED_MATHEMATICS_AND_RECORDED_MECHANICS_WITH_MINOR_DOCUMENTARY_FINDINGS with no mandatory mathematical or mechanical finding. Exact receipts, review hashes, warnings, cache/resource/runtime/usage limits and unchanged proof/compiler inputs are in VERIFICATION.json. Independent documentary-delta closure and exact software-only export are recorded separately by the coordinator. New public commit/release, hosted preflight, service submission/review and registration have not occurred.
+
+# Complete finite connectivity checker and exact cut procedure
+
+Actual finite assignment pool, exact-minimum choice, complete connectivity checker, genuine disconnected-fiber boundary cuts, strict progress and history preservation yield terminal optimum or cap-relative infeasibility; cap n covers every finite fiber. All existing owning control propositions are complete compared SUPPORT components.
+
+Original thesis and held 2020 joint publication are separate versions. These exact retained finite results preserve their explicit repairs and qualifications. No historical solver, implementation, generator identity, sampling law, hardware campaign, general contraction/deletion equivalence, optional objective or adopted general algebra theorem is certified. Original claim dispositions are unchanged; components and controls are not new research credits. Classical noncomputable finite choice is mathematical exactness, with a rejection bound of 2^(n*m), not executable commercial-solver runtime, timeout/status or recovered-program validation. The local-neighbor source checker is repaired.
+
+Existing disconnected nonempty graph/assignment controls demonstrate a genuine rejection, preserved competitor and explicit infeasible output.
+
+Challenge imports only Mathlib and independently retains complete computational source bodies and full advertised theorem types. Solution imports the substantive unchanged source closure and never imports Challenge. Native full Source-to-Solution and Source-to-Challenge type/universe comparisons, complete computational and unselected-helper VALUE/TYPE/constructor checks, standard-only transitive axioms and genuine Comparator with Lean/NanoDa/con-ron require actual bounded execution. VERIFICATION.json records factual stages.
+
+Source version/argument correspondence and credits are in SOURCE-MAPPING.md and SOURCE-MANIFEST.json. Source documents are cited and excluded. Support components and package/interface counts confer no new theorem credits or promised registry entries. Independent source-first mathematical/documentary acceptance, rights, archive/Git, actual hosted rendering, service mechanics and publication remain coordinator-owned gates. Offline metadata/schema and compiler ranges do not certify those external stages.
+
+Native usage/model/cost/billing/parent overlap is unavailable; root alone writes the usage ledger.

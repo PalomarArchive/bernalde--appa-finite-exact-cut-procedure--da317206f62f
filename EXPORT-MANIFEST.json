@@ -1,0 +1,207 @@
+{
+  "status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "files": [
+    {
+      "path": ".github/workflows/palomar-preflight.yml",
+      "bytes": 836,
+      "sha256": "47b4a4fcd27b4a8068f08f23e0c15bc3eb38e20da1f6cb3b06abd96c3db57099"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 42,
+      "sha256": "94a3666e7596db603645ec7eaa358b92ede245882a9f3a600eaa57f1ea69b1b0"
+    },
+    {
+      "path": "AppendixA.lean",
+      "bytes": 8332,
+      "sha256": "388b91a40bbec2428f4bd1e58cdd18dc62f19bde7aa9d566d6173831bc6ad95f"
+    },
+    {
+      "path": "AppendixAAssignment.lean",
+      "bytes": 6552,
+      "sha256": "eb941e50799fcfda60df2d06c79f4a9590c31758480d1b30c57957f61312c912"
+    },
+    {
+      "path": "AppendixACutProcedure.lean",
+      "bytes": 13198,
+      "sha256": "679903d8d7e813849ddad4e3ed699f3d6d6d23d7b06821a88e4dbc1d5de9469c"
+    },
+    {
+      "path": "AppendixAEdges.lean",
+      "bytes": 6503,
+      "sha256": "6aac3974d2e1e5ac78218509a4c2d7b8f6408b532fcd2f233c9de973b75a0474"
+    },
+    {
+      "path": "AppendixAMaster.lean",
+      "bytes": 6985,
+      "sha256": "d4f6dba16ba27118ba08c7be658280acd5173d578604a199ff99a8752a4cacc0"
+    },
+    {
+      "path": "AppendixAModel.lean",
+      "bytes": 2962,
+      "sha256": "0c11600a4cecfe1fe077aafc9d852b1bcbeff5936d154ae6fb57224bbf0a3428"
+    },
+    {
+      "path": "AppendixAModelControls.lean",
+      "bytes": 6336,
+      "sha256": "3a41f91b050485dc0238c1441bd74b14d45fef37a22125dafe663641adca3192"
+    },
+    {
+      "path": "AppendixAModelInterfaces.lean",
+      "bytes": 6201,
+      "sha256": "6f3a88bd0ab4c9aefb421eb8bbc4f0f8be4ac29c364dc8b5c9aac6df1f6e3fdf"
+    },
+    {
+      "path": "AppendixAMonolithic.lean",
+      "bytes": 5387,
+      "sha256": "fb9e832593fad7b92c5fa167e3913b45196f89cfbf3d63dd316821bcf702d671"
+    },
+    {
+      "path": "AppendixAPaths.lean",
+      "bytes": 7434,
+      "sha256": "50fc946f9986b36026766c83e7c4e4aa16dd6fc8cf91997e3b5056bc978ebe6e"
+    },
+    {
+      "path": "AppendixAProcedure.lean",
+      "bytes": 5265,
+      "sha256": "32200e91985f4590aa7803818e46b586a9a06dc48deb20ba474223ffb60bf8d7"
+    },
+    {
+      "path": "AppendixAProcedureControls.lean",
+      "bytes": 3697,
+      "sha256": "efa44dd74aa37d74599fb1eff9cf9d51e4c6807184af5af17676c51d0659610b"
+    },
+    {
+      "path": "AppendixASelectors.lean",
+      "bytes": 11821,
+      "sha256": "99517b05ca73ebaf88bab9422c0847556b36bdeaff711b97b1db4a7a5f6aaacc"
+    },
+    {
+      "path": "AxiomAudit.lean",
+      "bytes": 10136,
+      "sha256": "804583b90a02f32b1c28b93adff9d68a0ce9a1af8dd9bd355f381a53f2068a61"
+    },
+    {
+      "path": "Challenge.lean",
+      "bytes": 25090,
+      "sha256": "b9645be77bf9a1343c03c77b7b3a3c1a57dbc8a6db51a7421d6930be0aa775e7"
+    },
+    {
+      "path": "Chapter02.lean",
+      "bytes": 11829,
+      "sha256": "3019ef1caad4ab531143bd937fae56812bb9959a658bbe7368b5d5c761cc08af"
+    },
+    {
+      "path": "Chapter02Model.lean",
+      "bytes": 17042,
+      "sha256": "01043a5cc7eb7291f008533cf2c8276773368541a7a15ef83756f50fc6f3a535"
+    },
+    {
+      "path": "Chapter10.lean",
+      "bytes": 8137,
+      "sha256": "8a91be8dd1e48d1d263dad332c95e60745553bcd12aeefbfcf2093bfc521e77d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "MigrationListChain.lean",
+      "bytes": 2307,
+      "sha256": "2718aee7381327f06343ac5e8cce710c113f524b952758b53e666c2186487e7a"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 685,
+      "sha256": "e210c97579f200b0c8d2f0cd99137569142041a1ba682ee3b52c9f949903bd7e"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 1601,
+      "sha256": "de93d3827adc91d22673c70290927f5aac0d784b568e3e203ba926cadd68880e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3076,
+      "sha256": "e7b4136be75f33843f71d4849ec0d10a6fb2963b09b0789088d8ee5afbf334bd"
+    },
+    {
+      "path": "RELEASE-STATUS.md",
+      "bytes": 901,
+      "sha256": "9d6aa9a2346a118a08e333df77d8dce651a9afe81487bcdfae842733b1573cff"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 77416,
+      "sha256": "d8286282e4c7fe0d388897c9fd9a1caa85e5d7053730e069128a1bee6485879b"
+    },
+    {
+      "path": "SOURCE-MAPPING.md",
+      "bytes": 10798,
+      "sha256": "4422bfb9e086e7929c3bc46dceeeada1b5c70eb5fdabfdf25c9d551ab497e20e"
+    },
+    {
+      "path": "Solution.lean",
+      "bytes": 12148,
+      "sha256": "fa1d3cfe1c11f34ccffc9fb05c5b11d8b478474867ce36e64d642d8fc7d4337e"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 71232,
+      "sha256": "e6468ea3c4ee63cc4c6d88f704d49a42f1836c4210728c1fbe398bf219c4b65f"
+    },
+    {
+      "path": "comparator.json",
+      "bytes": 1647,
+      "sha256": "e645177c0166f6f08736e1ec31768e524531cb503680462abae79286a0b881ec"
+    },
+    {
+      "path": "formalization.yaml",
+      "bytes": 21920,
+      "sha256": "38dfc04995ed19daad67c41eaa90c79267d30a3a199435580c22740a349af70c"
+    },
+    {
+      "path": "lake-manifest.json",
+      "bytes": 3565,
+      "sha256": "9f9b98375d5d24a7748f5d7418bf26105f17d8dfcdea38cb16b26899a6416424"
+    },
+    {
+      "path": "lakefile.toml",
+      "bytes": 1545,
+      "sha256": "3161ab20876533cf519c8630895e25870570d6622ff6d9a0a385159797ab761c"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "scripts/LICENSE-PalomarTemplate",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "scripts/NOTICE-PalomarTemplate.md",
+      "bytes": 352,
+      "sha256": "bbc0390a4aae18471282961c2c74a459501be55e649a5394cf0860b52e110d9c"
+    },
+    {
+      "path": "scripts/check-lean-sources.py",
+      "bytes": 4057,
+      "sha256": "6919911f9905fcc9f01cac96e8c98a348a192a5550a10d127b0b3ced2d74bc5a"
+    },
+    {
+      "path": "scripts/verify.py",
+      "bytes": 4268,
+      "sha256": "0dd8fa9c84678a5562442001a390e66ee16e116ef161112c506471bc0828b65e"
+    }
+  ],
+  "excluded": [
+    ".lake",
+    ".git",
+    "private preparation/review/diagnostic records",
+    "original thesis and articles",
+    "compiled/cache objects"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AppendixATheory.allFiberCheck_eq_true_iff",
+    "AppendixATheory.solveEmbedding_terminal",
+    "AppendixAPaths.palomar_connectedCheck_eq_true_iff",
+    "AppendixATheory.palomar_allFiberCheck_eq_true_iff",
+    "AppendixATheory.palomar_cutHolds_iff_sourceCutRow",
+    "AppendixATheory.palomar_rejectedCut_valid",
+    "AppendixATheory.palomar_retainCut_card_lt",
+    "AppendixATheory.palomar_cutRun_correct",
+    "AppendixATheory.palomar_masterPool_iff_source_rows",
+    "AppendixATheory.palomar_solveEmbedding_correct",
+    "AppendixATheory.palomar_solveEmbedding_none_iff",
+    "AppendixATheory.palomar_solveEmbedding_some_optimal",
+    "AppendixATheory.palomar_solveEmbedding_terminal",
+    "AppendixATheory.palomar_solveEmbedding_history_preserves",
+    "AppendixATheory.palomar_solveEmbedding_rejection_bound",
+    "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff",
+    "AppendixATheory.palomar_returned_monolithic_optimum",
+    "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible",
+    "AppendixATheory.palomar_exactMin_singleton",
+    "AppendixATheory.palomar_singleton_rejection_control",
+    "AppendixATheory.palomar_disconnected_checker_rejects",
+    "AppendixATheory.palomar_disconnected_actual_one_rejection",
+    "AppendixATheory.palomar_reversed_procedure_optimum",
+    "AppendixATheory.palomar_empty_logical_procedure",
+    "AppendixATheory.palomar_zero_cap_procedure",
+    "AppendixATheory.palomar_impossible_size_procedure"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

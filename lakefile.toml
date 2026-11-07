@@ -1,0 +1,84 @@
+name = "appa_finite_exact_cut_procedure"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Chapter02"
+roots = ["Chapter02"]
+
+[[lean_lib]]
+name = "Chapter02Model"
+roots = ["Chapter02Model"]
+
+[[lean_lib]]
+name = "Chapter10"
+roots = ["Chapter10"]
+
+[[lean_lib]]
+name = "AppendixA"
+roots = ["AppendixA"]
+
+[[lean_lib]]
+name = "AppendixAModel"
+roots = ["AppendixAModel"]
+
+[[lean_lib]]
+name = "AppendixAAssignment"
+roots = ["AppendixAAssignment"]
+
+[[lean_lib]]
+name = "AppendixAEdges"
+roots = ["AppendixAEdges"]
+
+[[lean_lib]]
+name = "AppendixAMaster"
+roots = ["AppendixAMaster"]
+
+[[lean_lib]]
+name = "AppendixAModelInterfaces"
+roots = ["AppendixAModelInterfaces"]
+
+[[lean_lib]]
+name = "MigrationListChain"
+roots = ["MigrationListChain"]
+
+[[lean_lib]]
+name = "AppendixAPaths"
+roots = ["AppendixAPaths"]
+
+[[lean_lib]]
+name = "AppendixASelectors"
+roots = ["AppendixASelectors"]
+
+[[lean_lib]]
+name = "AppendixACutProcedure"
+roots = ["AppendixACutProcedure"]
+
+[[lean_lib]]
+name = "AppendixAProcedure"
+roots = ["AppendixAProcedure"]
+
+[[lean_lib]]
+name = "AppendixAMonolithic"
+roots = ["AppendixAMonolithic"]
+
+[[lean_lib]]
+name = "AppendixAModelControls"
+roots = ["AppendixAModelControls"]
+
+[[lean_lib]]
+name = "AppendixAProcedureControls"
+roots = ["AppendixAProcedureControls"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

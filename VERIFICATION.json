@@ -1,0 +1,823 @@
+{
+  "status": "LOCAL_CHECKED_AGENT_REVIEWED_DOCUMENTARY_SUCCESSOR",
+  "theorem_targets": [
+    "AppendixATheory.allFiberCheck_eq_true_iff",
+    "AppendixATheory.solveEmbedding_terminal",
+    "AppendixAPaths.palomar_connectedCheck_eq_true_iff",
+    "AppendixATheory.palomar_allFiberCheck_eq_true_iff",
+    "AppendixATheory.palomar_cutHolds_iff_sourceCutRow",
+    "AppendixATheory.palomar_rejectedCut_valid",
+    "AppendixATheory.palomar_retainCut_card_lt",
+    "AppendixATheory.palomar_cutRun_correct",
+    "AppendixATheory.palomar_masterPool_iff_source_rows",
+    "AppendixATheory.palomar_solveEmbedding_correct",
+    "AppendixATheory.palomar_solveEmbedding_none_iff",
+    "AppendixATheory.palomar_solveEmbedding_some_optimal",
+    "AppendixATheory.palomar_solveEmbedding_terminal",
+    "AppendixATheory.palomar_solveEmbedding_history_preserves",
+    "AppendixATheory.palomar_solveEmbedding_rejection_bound",
+    "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff",
+    "AppendixATheory.palomar_returned_monolithic_optimum",
+    "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible",
+    "AppendixATheory.palomar_exactMin_singleton",
+    "AppendixATheory.palomar_singleton_rejection_control",
+    "AppendixATheory.palomar_disconnected_checker_rejects",
+    "AppendixATheory.palomar_disconnected_actual_one_rejection",
+    "AppendixATheory.palomar_reversed_procedure_optimum",
+    "AppendixATheory.palomar_empty_logical_procedure",
+    "AppendixATheory.palomar_zero_cap_procedure",
+    "AppendixATheory.palomar_impossible_size_procedure"
+  ],
+  "main_interface_count": 24,
+  "proof_support_comparison_targets": [
+    "AppendixATheory.allFiberCheck_eq_true_iff",
+    "AppendixATheory.solveEmbedding_terminal"
+  ],
+  "source_modules_copied_exact": 17,
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "independent_review": {
+    "verdict": "ACCEPT_SCOPED_MATHEMATICS_AND_RECORDED_MECHANICS_WITH_MINOR_DOCUMENTARY_FINDINGS",
+    "record": "PROJECT-S290 review/appa-fresh/PROCEDURE-REVIEW.md",
+    "report_sha256": "44cde77a2c938ca3fb6ecf132afd3e88e99b941f8cc6a40524721ee7cdbeea8f",
+    "findings_sha256": "5ba460035e5d4b2897d8933b5be13deab38f9e7ea01573faf8f3f7008b1c42b0",
+    "scope": {
+      "main": 16,
+      "control_aliases": 8,
+      "ordinary_support_roots": 2,
+      "total_roots": 26,
+      "intentional_holes": 26,
+      "extra_helper_holes": 0,
+      "native_closure": 89,
+      "computations": 74,
+      "selected_support_types": 2,
+      "unselected_proof_values": 7,
+      "constructor_metadata": 6,
+      "source_to_both_aliases": 24,
+      "headers_compiler_anchors": 94
+    },
+    "mathematical_or_mechanical_mandatory_findings": [],
+    "documentary_delta_closure": "Recorded separately by coordinator after independent inspection of this exact documentary successor.",
+    "reviewer_reran_proof_checks": false,
+    "human_peer_review_claimed": false,
+    "requested_model": "Astra",
+    "requested_effort": "high",
+    "observed_runtime_model": null,
+    "observed_runtime_effort": null,
+    "initial_mandatory_documentary_findings": [
+      {
+        "id": "PROCEDURE-DOC-01",
+        "severity": "minor",
+        "mandatory_before_exact_documentary_closeout": true,
+        "location": "SOURCE-MANIFEST.json formatting_policy and exact_canonical_terminal_statement_representation.reason",
+        "finding": "Blanket original-token/indentation preservation conflicts with explicitly compiler-printed terminal type and generic Sort matcher. Clarify that final independent support explicitly supplies the matcher; preserve historical blanket preparation wording.",
+        "required_change": "Document precise exception and native full TYPE/VALUE correspondence without claiming original token/byte identity; no source/checker changes."
+      },
+      {
+        "id": "PROCEDURE-DOC-02",
+        "severity": "minor",
+        "mandatory_before_exact_documentary_closeout": true,
+        "location": "SOURCE-MANIFEST.json exact_canonical_terminal_statement_representation.complete_printed_canonical_type_sha256",
+        "finding": "Reproducible234537 hash binds the1318-character complete renamed theorem HEADER, not a type-only slice.",
+        "required_change": "Preserve historical field; name/document exact renamed-header convention. Optional separate precise type-only field may bind90904c slice."
+      }
+    ],
+    "exact_report_text_verbatim": "# Independent PROCEDURE packet review — PROJECT-S290\n\n**Verdict: accept scoped mathematics and recorded local mechanics, with two minor mandatory documentary findings before exact successor closure.** No mandatory mathematical or mechanical finding was identified; the documentary findings are recorded below. This is the separately released, returned quiescent `appa-finite-exact-cut-procedure` packet. Its 26 selected roots comprise 16 main interfaces, eight control/support aliases and two ordinary necessary source propositions. They are not 26 research results. No new proof/compiler/checker/solver/experiment was run for this review.\n\n## Source-first order and identity\n\nAPPA-PROCEDURE-REVIEW-TASK.json was read before this candidate body. The original, final published and retained source phases were independently completed and sealed before any candidate exposure, with seals respectively `3ebe8175c45bfa610f2ad20d4fc20e15e5eba2f4917f76f4480a6789c931bd53`, `765147678d13a1df73c13dd0d3a88746e56fa4df6e7d3399228b3ecc6a65d0b2` and `34e4611d48cd41c27bdd237c93ab9d7c5b5867d2e1f175528309ffedb5d85172`. Those accounts retain their original EOF, rendering, administrative exposure, hash timing and extraction limitations. This phase follows separately sealed POLYNOMIAL, BETAMASKS, ASSIGNMENT, PATHS and their released documentary phases. No other reviewer's source account was read as a substitute.\n\nOriginal thesis Appendix A is `sources/latex/ChEmbedding/embedding.tex`, SHA256 `bd060c68572047a7fcbbdced4de9f9f706f65c9779c2b528333bb3c4bec55ac6`, 1326 records, with all 26 original rendered physical pages483–508 / printed445–470 inspected in the original phase. The held final paper is **Integer Programming Techniques for Minor-Embedding in Quantum Annealers**, David E. Bernal, Kyle E. C. Booth, Raouf Dridi, Hedayat Alghassi, Sridhar Tayur and Davide Venturelli, CPAIOR2020, LNCS12296, pp.112–129, DOI10.1007/978-3-030-58942-4_8; held PDF SHA256 `dd4fca9120dab12751e097e4e4d9cadb10af5f1635b9b3b303181a4b63b6e8ee`. All18 pages were independently read/rendered in the published phase. Joint mathematical authorship is distinct from present proof-software responsibility. The final paper lacks the thesis algebra tutorial; no tutorial defect is attributed to it. No identity with an unseen draft, supplement or cited paper is assumed.\n\nBoth read primary versions actually contain the decomposition prose, local selected-neighbor checker description and incumbent boundary cut. The thesis at645–734 and final paper's decomposition section have no formal invariant/termination proof or algorithm pseudocode block. The boundary cut's remove/add argument is present as explanatory prose. The retained exact finite procedure adds a proof route for the qualified repaired model; it does not recover or validate historical C++/CPLEX/Pyomo behavior. The source's cap-contingent infeasibility caution remains meaningful.\n\n## Actual mathematical objects and all 16 main interfaces\n\nAll carriers are finite `Fin n` and `Fin m`, with arbitrary natural n,m,k. Physical and logical edge sets are finsets of ordered pairs, interpreted by symmetric membership `(a,b)∈E ∨ (b,a)∈E`; loops or storage of both orientations are permitted unless a type explicitly excludes loops. `Alpha n m` is `Fin n → Fin m → Bool`. A fiber is the selected physical finset for one logical label. `RowBounds k` imposes at most one label per physical vertex and a nonempty fiber of cardinality at most k per logical vertex. Unused physical vertices are permitted. `Embedding` adds edge coverage and restricted-edge reflexive-transitive connectivity of each fiber. `RelaxedMaster` replaces global connectivity with the local neighbor condition. The latter is insufficient for disconnected components without isolated vertices. The model is not an independently established equivalence to arbitrary contraction/deletion definitions of graph minors.\n\n`footprint` is the count of physical vertices bearing any label. Under exclusivity this equals the sum of Boolean assignment bits used by the monolithic objective. `connected E ∅` is vacuously true; nonempty fibers come from RowBounds, not from connected. Paths are lists without repeated vertices, with distinct endpoints, correct head/last, edge-chain adjacency and a bound on **vertices**, not edges. `connectedCheck E S` tests all selected pairs, accepting equality directly or a contained path from the complete catalogue at cap n. Thus self-reachability, empty and singleton fibers are handled explicitly, and every finite connected fiber fits the ambient physical vertex cap.\n\nThe main interfaces below were read completely in both independent Challenge and completed Solution, together with their source proofs. `palomar_` is omitted from the display names for readability; the actual 24 aliases are retained in evidence.\n\n| Main interface | Exact scope and proof route |\n| --- | --- |\n| `connectedCheck_eq_true_iff` | For every finite E,S, the Boolean check is true iff restricted-edge connectivity holds. Catalogue paths give reachability; reverse implication converts RTC to a walk in a loopless restricted SimpleGraph, takes a simple path, and uses contained-support cardinality ≤n. Self-pairs use reflexivity. No correctness oracle is assumed. |\n| `allFiberCheck_eq_true_iff` | For every E,A, `decide (∀j, connectedCheck E (fiber A j)=true)` is true iff every fiber is connected. This is obtained by decide/forall congruence from the complete checker. |\n| `cutHolds_iff_sourceCutRow` | For every E, cut c and A, the natural-cardinality row is equivalent to the real Boolean-bit row. No disconnectedness hypothesis is needed merely for this arithmetic equivalence. The intersection bound justifies casting natural subtraction without truncation error. |\n| `rejectedCut_valid` | Given `hbad : ¬∀j, connected E (fiber A j)`, classical choice supplies a label with a disconnected fiber, and the cut's rejected set is exactly that fiber. The validity predicate is this actual disconnectedness. |\n| `retainCut_card_lt` | For A actually in a finite pool and the same hbad, filtering by its rejected cut strictly reduces cardinality. This requires actual membership; it is not a claim about an arbitrary cut or absent assignment. |\n| `cutRun_correct` | For a Boolean checker with exact two-way connectivity specification, sufficient fuel `pool.card≤fuel`, all pool members satisfying RelaxedMaster, every true capped embedding retained in the pool, and every initial history cut valid, the answer is correct, every returned history cut is valid and rejected steps≤initial pool.card. This full list of invariants is retained in the type. |\n| `masterPool_iff_source_rows` | Membership in the finite master pool with a given history iff there exist Z,w satisfying the **repaired** master rows and all real source cut rows in that history. This is an auxiliary projection and arithmetic bridge; it does not assert the malformed literal printed master is correct. It requires neither LoopFree L nor valid history, because it is a row equivalence rather than global feasibility preservation. |\n| `solveEmbedding_correct` | Instantiates the generic proof with allFiberCheck, the exact initial master pool, empty history, and fuel equal to initial pool cardinality. Returns AnswerCorrect, valid cuts and the rejection-count bound. No user-supplied research oracle remains. |\n| `solveEmbedding_none_iff` | At each fixed E,L,k, returned none iff no A satisfies the capped Embedding predicate. This conclusion concerns the complete specified solveEmbedding initialization, not arbitrary calls to cutRun. |\n| `solveEmbedding_some_optimal` | Given the actual result equals some A, A is an embedding and its footprint is ≤that of **every** B embedding at the same E,L,k. This is an attained global optimum of that finite capped model, not just local or incumbent optimality. |\n| `solveEmbedding_terminal` | The entire canonical matched proposition: none implies final retained masterPool is empty; some A implies A belongs to that final masterPool and allFiberCheck E A=true. Both branches and the exact history expression are present, including the full printed canonical type and generic matcher described below. |\n| `solveEmbedding_history_preserves` | For every true embedding A at the fixed cap, A is a member of the final master pool and satisfies every real source cut row in the returned history. This provides full competitor preservation, not only preservation of the eventual answer. |\n| `solveEmbedding_rejection_bound` | Rejected master assignments ≤`2^(n*m)`, via initial pool cardinality≤the cardinality of all Boolean assignments. Steps count rejections, not solver calls, connectivity work, numerical iterations, wall time or memory. |\n| `solveEmbedding_full_cap_none_iff` | At physical cap n, none iff there is no A and **any** k with Embedding E L k A. Every finite fiber lies inside Fin n, so `∃k, Embedding E L k A ↔ Embedding E L n A`. This genuinely covers all cap choices at the fixed finite carriers, without asserting an unrestricted graph-minor theorem or hardware-size bound. |\n| `returned_monolithic_optimum` | Under **LoopFree L** and a returned some A, there exist D,G with MonolithicOptimal E L k A D G. It composes the attained capped footprint optimum with full auxiliary projection and totalSize/footprint equality. |\n| `returned_none_iff_monolithic_infeasible` | Under **LoopFree L**, none iff no A,D,G satisfy the qualified monolithic rows at k. The logical loop-free premise is retained; no physical loop-free premise is silently added or removed. |\n\nThe last two results use selectable paths, complete static pair rows, opposite-orientation delta exclusivity and literal alpha rows. They do not reinstate the source's false all-contained-path-product biconditional. No minimax fiber objective, qubit weights, sampling law, embedding generator identity or additional hardware restriction is covered.\n\n## Cut and execution proof obligations\n\nA `FiberCut` consists of a logical index and a rejected physical finset S. `boundary E S` consists of vertices outside S adjacent to a member of S. The natural cut is\n\n`1 ≤ |S| − |S∩fiber A j| + |boundary(E,S)∩fiber A j|`.\n\nIts real source row is `1 ≤ Σ(v∈S)(1−bit(A v j)) + Σ(v∈boundary(E,S))bit(A v j)`. The conversion uses selected-bit sums equal to intersection cardinalities and the proof `|S∩T|≤|S|`. The subtraction is not treated as an unrestricted ring subtraction before that proof.\n\nFor a disconnected S and any connected T, the row holds. If S is not contained in T, at least one old selected vertex is removed. If S⊆T, assuming T avoids the external boundary would force each restricted reachability path to stay in S, implying S connected, a contradiction. The source boundary-cut proof expands exactly this remove/add reasoning through reachability induction. It needs no physical loop-free hypothesis. At the incumbent T=S, the old term vanishes and disjoint external boundary has zero intersection, so the right side is zero and the incumbent is rejected. Valid cuts preserve all genuine embeddings through their actual connected fibers.\n\n`masterPool` filters the full finite Boolean-assignment universe by RelaxedMaster and every historical cut. `retainCut` filters any supplied pool. `exactMin` uses `Classical.choose` on finite attainment of footprint minimum. The result structure stores an optional assignment, complete cut history and number of rejected assignments. cutRun has explicit fuel-zero, nonempty/empty pool and accepted/rejected checker branches. Each rejection prepends the chosen cut and recurses with one less fuel on a strictly smaller pool. All none/some branches and all structure fields are independently retained.\n\nThe induction on fuel does real work: at zero, sufficient-fuel implies empty pool, and embedding retention makes global infeasibility follow. In an accepted nonempty branch, master feasibility plus the exact checker gives an embedding; exact minimum and retention of all true competitors gives global optimum. In a rejected branch, strict decrease gives enough residual fuel, filtering preserves master feasibility, valid-cut preservation maintains all embeddings, and the history remains valid. The separate terminal theorem shows none is actual empty retained-master termination rather than arbitrary exhausted fuel. `cutRun_history_pool` also proves initial history is a suffix of final history; it is supporting source evidence read here, not an extra advertised compared alias.\n\nArbitrary `cutRun` calls without these invariants are not certified globally correct. In particular, the singleton rejection control below deliberately supplies a restricted pool; its none is not a global infeasibility proof for that graph. Noncomputable classical choice/exhaustive finite specification is a mathematical construction, not a claim of efficient executable solver code or proof of historical solver status handling.\n\n## Nonvacuity and all eight controls\n\nThe eight compared control/support aliases are the complete source statements, not tautological shadows of main conclusions:\n\n1. `exactMin_singleton`: any supplied nonempty singleton pool returns its member, proved by exactMin membership.\n2. `singleton_rejection_control`: for any exact checker and A with check A=false, `cutRun ... 1 {A} []` returns none, records exactly one rejection and has history length one. This directly exercises the rejected branch without requiring the singleton to contain every embedding.\n3. `disconnected_checker_rejects`: on Fin4 with physical edges {(0,1),(2,3)} and one all-selected fiber, the complete checker is false. The retained source establishes RelaxedMaster at cap4 but disproves connectivity by reachability from0 staying in {0,1}. Thus local neighbor rows can hold while connectivity fails.\n4. `disconnected_actual_one_rejection`: the same concrete all-selected fiber undergoes exactly one rejection in its singleton pool, with none and one history cut. It is an actual mathematical evaluation theorem, not an executed numerical experiment and not a claim that no embedding exists in the entire physical graph.\n5. `reversed_procedure_optimum`: physical Fin3 edge stored as (1,0), logical Fin2 edge (0,1), cap1. Some assignment is returned with footprint2, using the explicit reversedAlpha embedding and the lower bound of two logical labels. An unused physical vertex is allowed; adjacency is orientation-independent. The particular chosen optimal assignment is not asserted to equal reversedAlpha.\n6. `empty_logical_procedure`: for m=0 and arbitrary E,L,k, some assignment is returned with footprint0. Empty universal fiber obligations are appropriate and do not imply failure.\n7. `zero_cap_procedure`: if m>0 then cap0 returns none. The positive-logical premise matters; the preceding empty-logical result handles the excluded case.\n8. `impossible_size_procedure`: if n<m, any k returns none from exclusivity and nonempty fibers. No hardware-family theorem is inferred.\n\nThese supply positive, negative, empty-domain, capacity and progress cases with satisfiable premises. The generic history-preservation theorem preserves every actual competitor. There is no separate selected concrete same-graph competitor-survival alias in these eight; no extra such compiled witness is invented. The two ordinary source proposition supports below are not independent controls or research results.\n\n## Independent surface and native correspondence\n\nChallenge imports only Mathlib. Solution imports the unchanged substantive source closure and never Challenge. The 558-line,25090-byte Challenge has **26 deliberate sorry slots**:24 aliases (16main+8controls) plus `AppendixATheory.allFiberCheck_eq_true_iff` and `AppendixATheory.solveEmbedding_terminal`. Those two are necessary complete ordinary source propositions used by the computational/dependent type closure. They are holes in the independent Challenge and genuine completed source proofs in Solution, both selected by Comparator. There are **zero additional helper holes**, zero completed generated proof supports substituted for these holes, and zero computational-body exemptions. The independent support statements and their selected proof comparison are distinct from permitting `sorryAx` in a completed solution.\n\nThe complete terminal source proposition appears twice in Challenge (ordinary support and palomar alias), once in Solution, spelled with its complete actual compiler-printed canonical TYPE. Each has all n,m,E,L,k binders and both result branches. The explicit `solveEmbedding_terminal.match_1.{u_1}` has motive `Option (Alpha n m) → Sort u_1`, a none branch supplied through Unit and a some branch supplied through an assignment; its full body uses Option.casesOn. It has not been restricted to Prop-only motives merely because this particular statement instantiates the motive to Prop. The source and generic matcher type/body printed in cycle2 diagnostic1, lines839–910, were directly read and match the final displayed surfaces. The diagnostic's public theorem print says `<not imported>` for a proof body; its separate private IO import records ACTUAL_PRIVATE_VALUE_LOADED, and the actual full audit imports at default trust zero. A missing public printed proof is not treated as a new axiom.\n\nAxiomAudit's full code was read. It imports canonical sources privately into one source environment and imports one immutable independent Challenge environment. For every one of the24 aliases it compares the entire source type and universe parameters both to Solution and to Challenge using native Expr equality. It then recursively follows project definition/support/constructor dependencies. It compares full types/universes for everything; definition values, reducibility hints, safety and mutual-name metadata; full values and mutual-name metadata of unselected theorem helpers; and complete metadata for inductives/constructors/recursors, traversing constructor lists and recursor-rule constants. The selected two propositions are type-checked in the closure and separately proof-checked as actual Comparator roots. Their proofs are not expected to equal Challenge's intentional holes. No transformation, environment insertion, data substitution or checker exemption was added.\n\nThe actual full audit stdout has all24 SOURCE_FULL_TYPE_EQ and all24 SOURCE_CHALLENGE_FULL_TYPE_EQ names exactly matching the manifest, and closure89 =74 computational TYPE/VALUE entries +2 selected ordinary proposition TYPE entries +7 unselected proof TYPE/VALUE entries +6 full inductive/constructor/recursor entries. The seven unselected proof names are `AppendixAPaths.containsDecidable._proof_1`, `AppendixATheory.rejectedCut._proof_1`, `AppendixATheory.exactMin._proof_1`, `AppendixATheory.twoEdges._proof_1`, `AppendixATheory.twoLogical._proof_1`, `AppendixATheory.reversedPhysical._proof_1`, `AppendixAPaths.StaticPairRows._proof_1`. The six structural entries are FiberCut and ProcedureResult, each with its `.mk` and `.rec`. Computational closure includes `cutRun._f`, `cutRun.match_1`, `AnswerCorrect.match_1`, the full terminal matcher and all structure projections. Native alpha equality is not serialized-expression-byte equality; no raw-string difference is represented as a mathematical disproof.\n\nAll94 explicit Challenge headers match the source-anchor record, the current actual compiler-emitted `.ilean` ranges/selection spans and the selected source name. The `.ilean` hash is `28ad84fc7d7cf39691ba3f827b30089f0f693e3b9bc76c9939ba7544ce65442a`. All91 full source command inventory hashes match their exact canonical source slices **with final line terminators removed**, the inventory's convention. Headers and compiler ranges support normal source anchoring; they do not prove actual hosted Verso rendering. Generated native closure entries need not each have a new explicit source header.\n\n## Actual receipts, history and limits\n\nThe handoff SHA256 is `6e012140c0a35fb4369b1d012faa46f96dcdbf026501c13b5a19c6fe3173e484`. The actual final receipt is `verification/appa-procedure-c2-full/result.json`, SHA256 **`2e7b8840bf5ce4008e21d4ea470b601c7b390b32614b47eea1f84ffb56058369`**. All23 steps exit0: version,17 source modules, Challenge, Solution, default build, axiom audit and genuine Comparator. The actual build configuration has19 declared module roots, matching the serial source order plus Challenge/Solution. The full axiom log SHA is `5771fe81af4c5dfe91317cabd733686b5e5bfb275522f2f46d332ae4747353f8`. All26 unique configured roots are present; each reports only propext, Classical.choice and Quot.sound. No selected solution root reports sorryAx or an unproved research-specific axiom.\n\nThe genuine Comparator stdout SHA is `4906383c06d29f1f85e78fb50427411e539395f21dbbdeaef7516131d8b3ab3b`; it exports all26 roots and records con-ron acceptance of11034 declarations with `--verified`, NanoDa acceptance, Lean default kernel acceptance and final success. Stderr SHA `7d5914578867f7566e2fb88af36272824c6aa40b8e4828cfcea23485a4fa693c` preserves the hoisting notice for Nat.mul._f and Nat.mul. Recorded kernel agreement is evaluated under the installed compiler, binaries, caches and runtime; no fresh binary or trusted-base attestation is supplied by this read-only review.\n\nRequest SHA `f81478340468953eedd5c2da9ed606479a05bcd11588abf0b002134b0199fa16`, control-exit SHA `c71a081deb44a6360d2300430fe49adec5a617335cd31d57f67eed16e0f30b85` and launch-log SHA `744aad4b393759b25c73174d6490dc3d6136f41181c23f3361c3ed8bfb1a5a9a` match the recorded bindings. Control return0 and no control error accompany the actual inner pass; a frozen launch request alone is not a proof verdict. Runner SHA `e89ac144d64f94eb4933f65ef45c2a5008e1b5428a3e56a4cb9d36083f56a046` and old actual verifier SHA `4725489f75464f7c986c9f8082a881e6bf2b2116cd5f2765afe80ec33d0caaff` match their current files at review time. The separately reviewed prospective empty-axiom parser proposal was not used for this packet.\n\nAll17 copied source modules match current canonical bytes. All25 proof/compiler/config inputs, including the retained diagnostic input, match the full receipt and frozen request. The four documentary successor files reconstruct backward exactly to the full-gate input hashes: SOURCE-MAPPING.md, formalization.yaml, EXPORT-MANIFEST.json and VERIFICATION.json. All39 export entries match current files and sizes. The manifest's source-copy equality does not confer selected coverage on every theorem in those imported modules. The offline official metadata contract/v0.4-schema receipt is retained and hash-bound; no new schema or hosted/service check was executed here.\n\nThe actual histories are retained without resetting the cycle count:\n\n* Cycle1 full receipt `98683f65eecba15d9ace5ad85ca26734c92a298855d169f184d1b0ba06e46819`:22 steps, failure at the native axiom/source audit because the original terminal type and palomar alias elaborated to distinct named matchers. The log explicitly reports complete Source→Solution type/universe mismatch at palomar_solveEmbedding_terminal. No Comparator pass was reached.\n* Cycle2 diagnostic1 receipt `a797bac3f23960ab2be281883e8ef8bb3541f03c4d4a494d563146b136d292da`:bounded diagnostic success only, not package verification. Its print log SHA `ecda2945a91139e550b35b593580327d6b38af3042a27154280107bb543caba5` records the canonical terminal type and full generic matcher; the diagnostic input SHA `fd19676a9a91f40cfed4fd152da4194da809e73728f137692e8252ff4a7bf65b` agrees with its receipt.\n* Cycle2 diagnostic2 receipt `24c2fb788151aca1e687ca2cc0212488f02a9329f76d187665f8a8a66b4667c0`:failed, with unknown canonical terminal matcher in the one-file independent context. Parsed census records two unequal entries: ordinary terminal support type differs despite equal universe parameters, and the canonical matcher is missing. The source-support match had reused AnswerCorrect.match_1. This is preserved engineering history, not mathematical counterevidence.\n* Cycle2 full receipt above:actual complete pass after explicitly retaining the full canonical matcher and terminal type. Final cycle consumed two diagnostics and one full gate; total preparation cycles two. No source theorem, pinned toolchain, mathematical scope or checker was changed to obtain this result.\n\nAll98 stdout/stderr hashes across these four attempts agree with their receipts (46 final full,44 first full,4+4 diagnostic streams). Failed attempts and their unknown costs remain evidence. Exact old failed candidate snapshots are referenced by producer records; they were not treated as current passed inputs.\n\nThe current run contains78 intentional `sorry` warning occurrences (26 distinct Challenge holes replayed three times). There are217 other warning-prefixed lines,28 distinct; the producer's220 raw-substring count additionally includes three hint sentences ending in `warning:`. This distinction is an accounting convention, not three extra compiler failures. Warnings include unused simp arguments, deprecated names and explicit auto-generated matcher references/unused binder. None is silently suppressed. No nonstandard axiom is inferred from a warning.\n\nThe recorded Lean is4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, and mathlib revision56a005855ea17e0b0958f73ec801ae140b0a1679. Exact pinned upstream caches may be reused read-only; candidate project modules are explicitly built, but this is not a cold rebuild of every dependency. The recorded limit is12GiB (`12884901888` bytes), no swap, two CPU quota; peak8868814848 bytes and zero reported OOM events. The enforced1000-line cap is unchanged;558 lines exceeds the300-line advisory but25090 bytes is below32768. No new large-byte exemption is required.\n\n## Documentary findings and residual scope\n\n**PROCEDURE-DOC-01 — minor, mandatory documentary qualification before exact successor closure.** SOURCE-MANIFEST.json `formatting_policy` still says every original definition/type token and body indentation is retained and only empty lines may be removed. Actual terminal support/aliases intentionally use the full printed canonical type and an explicit compiler-printed generic matcher; the precise `exact_canonical_terminal_statement_representation` and SOURCE-MAPPING paragraph already explain the justified representation. Preserve the blanket preparation policy as historical, add a current exact exception distinguishing original source bytes from complete native type/value correspondence, and make the representation's `reason` unambiguous: the final independent support **explicitly supplies** the full canonical matcher rather than relying on its literal original header to generate that name. No source or proof change is requested. Normal namespace AppendixA / AppendixAPaths / AppendixATheory / Chapter10 is accurate.\n\n**PROCEDURE-DOC-02 — minor, mandatory provenance-field naming/byte-convention qualification.** The manifest field `complete_printed_canonical_type_sha256` is reproducible but its name is misleading. Following the producer's separately supplied convention, I read only lines1–14 of `appa-notes/repair_procedure_cycle02.py` (never executed it). Starting at the actual printed `theorem AppendixATheory.solveEmbedding_terminal` header, take text before the newline preceding `<not imported>`, strip trailing whitespace, remove the terminal `:=`, strip again, and replace that fully qualified theorem name once by `palomar_solveEmbedding_terminal`. The resulting **1318-character complete renamed theorem header**, including `theorem palomar_solveEmbedding_terminal : `, hashes exactly `234537b1eebc4a06ffa0d7bfd1c2107ce761e9a4aa27e90907154c33e45755ce` and occurs in both alias surfaces. It is not the type-only slice. Preserve the old field/value historically and name/document this exact header digest explicitly. The independent delimiter-stripped type-only slice hashes `90904ce287056ceba68baf404cffce29ed336898b4f2a2a8430dda861a0ac3f6` and occurs once in Solution and twice in Challenge. A separately named type-only field can record that exact convention. The full log/input hashes and actual generic matcher type/body agree. This is not an unbound source/type discrepancy and requires no proof or checker change. No extraction convention was inferred from a target digest; the producer identified its saved code first, then I reproduced that precise text transformation independently.\n\nThe warning accounting is explicitly qualified above:220 non-sorry lines containing the substring `warning:` includes217 actual warning-prefixed lines plus three hints. Preserve the actual warning evidence and this distinction in any successor; it does not require a third mathematical/mechanical finding.\n\nNo mandatory mathematical or mechanical defect was identified in the actual scoped packet. Global minor-contraction equivalence, historical solver executable/status/runtime, graph/hardware construction/minimum families, experimental observations, general algebraic theory and tutorial root counting are outside this review. No external authors were contacted and no new public, hosted, service or registration stage occurred. Publisher custody is not redistribution permission; the software export's rights wording does not independently resolve publisher rights.\n\n## Read limits and evidence\n\nAll of Challenge558, Solution216, AxiomAudit91, AppendixACutProcedure280, AppendixAProcedure112, AppendixAProcedureControls84, AppendixAMonolithic111, AppendixA187, AppendixAPaths172 and AppendixAModelControls155 were read through EOF. The complete actual definitions, supports and all24 alias types were read. The seven APPA source modules needed directly for cut/procedure/control proofs were reread; unchanged Assignment/Model/Edges/Master/ModelInterfaces/Selectors contracts were reused from my complete matching-hash retained and later packet reads. All13 copied APPA modules match my original retained pre-read hashes. Chapter02, Chapter02Model and Chapter10 are imported foundation files whose selected Chapter10 bit contract and hashes were already retained; no full independent re-audit of those chapters is claimed. MigrationListChain and required path contracts were read in the earlier own PATHS phase and have matching hashes. Initial simplistic lookup in the retained-only module manifest reported false for these four absent entries; the supplement correctly marks absence as null and confirms the prior PATHS matching hashes, rather than interpreting absence as a source mismatch.\n\nThe task was read first;46 initial file hashes were captured before candidate bodies (the task itself was hashed after its required first read). Additional log/anchor/metadata hashes followed their reads, with timing preserved in INPUT-HASHES. Full original/published PDFs were not rerendered again in this phase. Only my own sealed accounts were consulted for the primary-version comparison. Own earlier administrative/status exposure and the separately authorized parser engineering review remain disclosed; no other reviewer's account, future candidate, private coauthor material, original ZIP or personal archive was read.\n\nOne combined tool response exceeded its total output budget while showing source-account hits, comparator excerpts and large receipt step arrays. The actual failure states, step labels/exits, exact log hashes and relevant comparator completion were recovered through smaller outputs and full parsed receipt checks. A later diagnostic2 tail encountered one large raw Expr JSON record and was truncated; all its non-Expr fields, name/type/level flags and missing-matcher record were then recovered by JSON parsing. Full raw Expr payloads were hash-bound but not manually read in their entirety. Diagnostic1 actual print lines839–910 were completely read; its earlier raw Expr dumps were bounded marker views rather than a claim of complete human inspection. These limits do not replace the actual full native equality pass. Comparator repetitive imported theorem info was not all manually reread; selected exports, all native markers, warning inventory and actual three-kernel completion were checked. Incidental imported Chapter02/Chapter10 status lines in the log do not constitute new chapter review.\n\nSource-command hashes initially compared with a retained terminal LF and therefore failed; all91 matched after applying the inventory's no-terminal-LF convention, explicitly recorded rather than silently ignored. The owned evidence code performs only JSON/text/hash/patch reconstruction; it does not import or execute candidate, checker or diagnostic code. No project validator, Lean/Lake, Comparator/kernel, numerical experiment, network or helper was run in this procedure phase. The one authorized Python parser fixture run belongs to the separately sealed engineering phase, not this packet.\n\nRequested Astra/high is not an observed runtime identity. Native model/effort, tokens, estimated cost, billing and parent inclusion/overlap remain unknown. Task issuance records root16 imported once; the latest parent update reports root17 imported once and continuing tail pending. No helper total is guessed or imported twice. Only root writes the ledger, integrates records and runs any separately authorized project-record validation. This scoped private agent review is neither human peer review nor new scientific audit/whole-thesis certification.\n",
+    "originating_freeze": {
+      "record": "review/appa-fresh/PROCEDURE-FREEZE.json",
+      "sha256": "17686ffebaf392842e423fca5cdf9a6f16d68312b07f407e4e808a302883c87c"
+    },
+    "documentary_status": "Root documentary-only exact successor; originating exact-delta closure remains separate and is not invented by this script."
+  },
+  "hosted_preflight": "not run",
+  "service_submission": false,
+  "registration": false,
+  "challenge_lines": 558,
+  "challenge_bytes": 25090,
+  "advisory_size_warning": true,
+  "resources": {
+    "memory_max": 12884901888,
+    "swap_max": 0,
+    "cpu_max": [
+      200000,
+      100000
+    ],
+    "memory_peak_bytes": 8868814848
+  },
+  "scope": "Actual finite assignment pool, exact-minimum choice, complete connectivity checker, genuine disconnected-fiber boundary cuts, strict progress and history preservation yield terminal optimum or cap-relative infeasibility; cap n covers every finite fiber. All existing owning control propositions are complete compared SUPPORT components.",
+  "limits": "Original thesis and held 2020 joint publication are separate versions. These exact retained finite results preserve their explicit repairs and qualifications. No historical solver, implementation, generator identity, sampling law, hardware campaign, general contraction/deletion equivalence, optional objective or adopted general algebra theorem is certified. Original claim dispositions are unchanged; components and controls are not new research credits. Classical noncomputable finite choice is mathematical exactness, with a rejection bound of 2^(n*m), not executable commercial-solver runtime, timeout/status or recovered-program validation. The local-neighbor source checker is repaired.",
+  "telemetry": {
+    "native_helper_tokens": null,
+    "estimated_cost_usd": null,
+    "actual_billed_usd": null,
+    "helper_model_inclusion_overlap": "unknown; coordinator alone reconciles; no helper totals inferred"
+  },
+  "substantive_repair_cycles": 2,
+  "source_first_independent_review": "ACCEPT_SCOPED_MATHEMATICS_AND_RECORDED_MECHANICS_WITH_MINOR_DOCUMENTARY_FINDINGS; exact bounded package-review binding below. Earlier retained science remains separate evidence, not a substitute for this review.",
+  "hosted_Verso_rendering": "unperformed; static explicit headers and compiler ranges cannot certify it",
+  "direct_full_source_type_audit": "Every main compared natively Source→Solution and Source→Challenge with universe parameters. Every selected computational full TYPE and VALUE plus recursively used project definitions/generated helpers/constructors/recursors checked in one immutable independent Challenge environment. Source private IO import loads proof values at default trust zero.",
+  "actual_attempt_history": [
+    {
+      "path": ".usage/exports/project-s290/verification/appa-procedure-c1-full/result.json",
+      "sha256": "98683f65eecba15d9ace5ad85ca26734c92a298855d169f184d1b0ba06e46819",
+      "saved_wrapper_state": "FAILED",
+      "state": "FAILED"
+    },
+    {
+      "path": ".usage/exports/project-s290/verification/appa-procedure-c2-diag1/result.json",
+      "sha256": "a797bac3f23960ab2be281883e8ef8bb3541f03c4d4a494d563146b136d292da",
+      "saved_wrapper_state": "PASS_BOUNDED_DIAGNOSTIC_ONLY_NOT_PACKAGE_VERIFICATION",
+      "state": "PASS_BOUNDED_DIAGNOSTIC_ONLY_NOT_PACKAGE_VERIFICATION"
+    },
+    {
+      "path": ".usage/exports/project-s290/verification/appa-procedure-c2-diag2/result.json",
+      "sha256": "24c2fb788151aca1e687ca2cc0212488f02a9329f76d187665f8a8a66b4667c0",
+      "saved_wrapper_state": "FAILED",
+      "state": "FAILED"
+    },
+    {
+      "path": ".usage/exports/project-s290/verification/appa-procedure-c2-full/result.json",
+      "sha256": "2e7b8840bf5ce4008e21d4ea470b601c7b390b32614b47eea1f84ffb56058369",
+      "saved_wrapper_state": "PASS_BUILD_AXIOMS_SANDBOXED_COMPARATOR_LEAN_NANODA_CONRON",
+      "state": "PASS_BUILD_AXIOMS_SANDBOXED_COMPARATOR_LEAN_NANODA_CONRON"
+    }
+  ],
+  "source_alias_comparison_targets": [
+    "AppendixAPaths.palomar_connectedCheck_eq_true_iff",
+    "AppendixATheory.palomar_allFiberCheck_eq_true_iff",
+    "AppendixATheory.palomar_cutHolds_iff_sourceCutRow",
+    "AppendixATheory.palomar_rejectedCut_valid",
+    "AppendixATheory.palomar_retainCut_card_lt",
+    "AppendixATheory.palomar_cutRun_correct",
+    "AppendixATheory.palomar_masterPool_iff_source_rows",
+    "AppendixATheory.palomar_solveEmbedding_correct",
+    "AppendixATheory.palomar_solveEmbedding_none_iff",
+    "AppendixATheory.palomar_solveEmbedding_some_optimal",
+    "AppendixATheory.palomar_solveEmbedding_terminal",
+    "AppendixATheory.palomar_solveEmbedding_history_preserves",
+    "AppendixATheory.palomar_solveEmbedding_rejection_bound",
+    "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff",
+    "AppendixATheory.palomar_returned_monolithic_optimum",
+    "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible",
+    "AppendixATheory.palomar_exactMin_singleton",
+    "AppendixATheory.palomar_singleton_rejection_control",
+    "AppendixATheory.palomar_disconnected_checker_rejects",
+    "AppendixATheory.palomar_disconnected_actual_one_rejection",
+    "AppendixATheory.palomar_reversed_procedure_optimum",
+    "AppendixATheory.palomar_empty_logical_procedure",
+    "AppendixATheory.palomar_zero_cap_procedure",
+    "AppendixATheory.palomar_impossible_size_procedure"
+  ],
+  "complete_main_result_comparison_targets": [
+    "AppendixAPaths.palomar_connectedCheck_eq_true_iff",
+    "AppendixATheory.palomar_allFiberCheck_eq_true_iff",
+    "AppendixATheory.palomar_cutHolds_iff_sourceCutRow",
+    "AppendixATheory.palomar_rejectedCut_valid",
+    "AppendixATheory.palomar_retainCut_card_lt",
+    "AppendixATheory.palomar_cutRun_correct",
+    "AppendixATheory.palomar_masterPool_iff_source_rows",
+    "AppendixATheory.palomar_solveEmbedding_correct",
+    "AppendixATheory.palomar_solveEmbedding_none_iff",
+    "AppendixATheory.palomar_solveEmbedding_some_optimal",
+    "AppendixATheory.palomar_solveEmbedding_terminal",
+    "AppendixATheory.palomar_solveEmbedding_history_preserves",
+    "AppendixATheory.palomar_solveEmbedding_rejection_bound",
+    "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff",
+    "AppendixATheory.palomar_returned_monolithic_optimum",
+    "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible"
+  ],
+  "complete_control_support_alias_targets": [
+    "AppendixATheory.palomar_disconnected_actual_one_rejection",
+    "AppendixATheory.palomar_disconnected_checker_rejects",
+    "AppendixATheory.palomar_empty_logical_procedure",
+    "AppendixATheory.palomar_exactMin_singleton",
+    "AppendixATheory.palomar_impossible_size_procedure",
+    "AppendixATheory.palomar_reversed_procedure_optimum",
+    "AppendixATheory.palomar_singleton_rejection_control",
+    "AppendixATheory.palomar_zero_cap_procedure"
+  ],
+  "proof_support_source_holes": [
+    "AppendixATheory.allFiberCheck_eq_true_iff",
+    "AppendixATheory.solveEmbedding_terminal"
+  ],
+  "completed_generated_proof_support_targets": [],
+  "completed_literal_source_proof_support_targets": [],
+  "Challenge_hole_count": 26,
+  "compared_root_count": 26,
+  "research_main_component_count": 16,
+  "complete_control_support_alias_count": 8,
+  "proof_support_comparison_count": 2,
+  "actual_result": {
+    "path": ".usage/exports/project-s290/verification/appa-procedure-c2-full/result.json",
+    "sha256": "2e7b8840bf5ce4008e21d4ea470b601c7b390b32614b47eea1f84ffb56058369",
+    "state": "PASS_BUILD_AXIOMS_SANDBOXED_COMPARATOR_LEAN_NANODA_CONRON",
+    "completed_utc": "2026-11-07T07:00:45.641379+00:00"
+  },
+  "solution_axioms": {
+    "AppendixATheory.allFiberCheck_eq_true_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.solveEmbedding_terminal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixAPaths.palomar_connectedCheck_eq_true_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_allFiberCheck_eq_true_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_cutHolds_iff_sourceCutRow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_rejectedCut_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_retainCut_card_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_cutRun_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_masterPool_iff_source_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_correct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_some_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_terminal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_history_preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_rejection_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_returned_monolithic_optimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_exactMin_singleton": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_singleton_rejection_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_disconnected_checker_rejects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_disconnected_actual_one_rejection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_reversed_procedure_optimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_empty_logical_procedure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_zero_cap_procedure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AppendixATheory.palomar_impossible_size_procedure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "source_full_type_checks": 24,
+  "source_anchor_receipt": {
+    "path": ".usage/exports/project-s290/appa-notes/appa-finite-exact-cut-procedure-SOURCE-ANCHORS.json",
+    "sha256": "689dab708c92207a05290cd3311248e9249b79f554cfe887fa53d82d4100b5b6"
+  },
+  "proof_and_compiler_inputs": {
+    "AppendixAPaths.lean": "50fc946f9986b36026766c83e7c4e4aa16dd6fc8cf91997e3b5056bc978ebe6e",
+    "comparator.json": "e645177c0166f6f08736e1ec31768e524531cb503680462abae79286a0b881ec",
+    "lake-manifest.json": "9f9b98375d5d24a7748f5d7418bf26105f17d8dfcdea38cb16b26899a6416424",
+    "AppendixAProcedureControls.lean": "efa44dd74aa37d74599fb1eff9cf9d51e4c6807184af5af17676c51d0659610b",
+    "Solution.lean": "fa1d3cfe1c11f34ccffc9fb05c5b11d8b478474867ce36e64d642d8fc7d4337e",
+    "AppendixAModelControls.lean": "3a41f91b050485dc0238c1441bd74b14d45fef37a22125dafe663641adca3192",
+    "AppendixAModelInterfaces.lean": "6f3a88bd0ab4c9aefb421eb8bbc4f0f8be4ac29c364dc8b5c9aac6df1f6e3fdf",
+    "AppendixASelectors.lean": "99517b05ca73ebaf88bab9422c0847556b36bdeaff711b97b1db4a7a5f6aaacc",
+    "Chapter02.lean": "3019ef1caad4ab531143bd937fae56812bb9959a658bbe7368b5d5c761cc08af",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "AppendixAProcedure.lean": "32200e91985f4590aa7803818e46b586a9a06dc48deb20ba474223ffb60bf8d7",
+    "AppendixAAssignment.lean": "eb941e50799fcfda60df2d06c79f4a9590c31758480d1b30c57957f61312c912",
+    "Chapter10.lean": "8a91be8dd1e48d1d263dad332c95e60745553bcd12aeefbfcf2093bfc521e77d",
+    "Chapter02Model.lean": "01043a5cc7eb7291f008533cf2c8276773368541a7a15ef83756f50fc6f3a535",
+    "AppendixAModel.lean": "0c11600a4cecfe1fe077aafc9d852b1bcbeff5936d154ae6fb57224bbf0a3428",
+    "MatcherDiagnostics.lean": "a5f3573b6a2b71fff8fa54152effd5d5093f7d0d8d2890792e67e95774cba298",
+    "Challenge.lean": "b9645be77bf9a1343c03c77b7b3a3c1a57dbc8a6db51a7421d6930be0aa775e7",
+    "AxiomAudit.lean": "804583b90a02f32b1c28b93adff9d68a0ce9a1af8dd9bd355f381a53f2068a61",
+    "AppendixACutProcedure.lean": "679903d8d7e813849ddad4e3ed699f3d6d6d23d7b06821a88e4dbc1d5de9469c",
+    "AppendixA.lean": "388b91a40bbec2428f4bd1e58cdd18dc62f19bde7aa9d566d6173831bc6ad95f",
+    "AppendixAEdges.lean": "6aac3974d2e1e5ac78218509a4c2d7b8f6408b532fcd2f233c9de973b75a0474",
+    "AppendixAMonolithic.lean": "fb9e832593fad7b92c5fa167e3913b45196f89cfbf3d63dd316821bcf702d671",
+    "lakefile.toml": "3161ab20876533cf519c8630895e25870570d6622ff6d9a0a385159797ab761c",
+    "AppendixAMaster.lean": "d4f6dba16ba27118ba08c7be658280acd5173d578604a199ff99a8752a4cacc0",
+    "MigrationListChain.lean": "2718aee7381327f06343ac5e8cce710c113f524b952758b53e666c2186487e7a"
+  },
+  "qualified_prior_attempt_evidence": [
+    {
+      "attempt": "appa-procedure-c1-full",
+      "state": "FAILED",
+      "failure": "Source to Solution terminal full TYPE mismatch: source and alias statement matches have distinct compiler helper names. No mathematical or checker changes.",
+      "frozen_failed_inputs": ".usage/exports/project-s290/appa-notes/procedure-cycle01-failed-inputs",
+      "cost": "unknown; retained"
+    },
+    {
+      "attempt": "appa-procedure-c2-diag2",
+      "state": "FAILED",
+      "failure": "Canonical terminal computational matcher absent; one-file source support reused AnswerCorrect.match_1. Complete actual canonical matcher and full support type now explicit from diagnostic1, no checker/data exemption.",
+      "cost": "unknown; retained",
+      "failed_inputs": ".usage/exports/project-s290/appa-notes/procedure-cycle02-diag02-failed-inputs"
+    }
+  ],
+  "completed_cycle_account": "Completed cycle2, actual appa-procedure-c2-full full gate PASS; exact receipt bound below.",
+  "logged_control_evidence": {
+    "request": ".usage/exports/project-s290/launches/appa-procedure-c2-full/REQUEST.json",
+    "request_sha256": "f81478340468953eedd5c2da9ed606479a05bcd11588abf0b002134b0199fa16",
+    "control_exit": ".usage/exports/project-s290/launches/appa-procedure-c2-full/CONTROL-EXIT.json",
+    "control_exit_sha256": "c71a081deb44a6360d2300430fe49adec5a617335cd31d57f67eed16e0f30b85",
+    "stdout_stderr_log": ".usage/exports/project-s290/launches/appa-procedure-c2-full/stdout-stderr.log",
+    "stdout_stderr_log_sha256": "744aad4b393759b25c73174d6490dc3d6136f41181c23f3361c3ed8bfb1a5a9a",
+    "runner_returncode": 0,
+    "control_error": null,
+    "all_frozen_candidate_files_verified": true,
+    "bounded_runner_and_verifier_unchanged": true,
+    "actual_inner_receipt_sha256": "2e7b8840bf5ce4008e21d4ea470b601c7b390b32614b47eea1f84ffb56058369",
+    "control_launch_alone_is_not_a_proof_verdict": true
+  },
+  "historical_preparation_ordinary_repair_cap": 2,
+  "historical_preparation_generated_helper_repair_cap": 5,
+  "historical_preparation_repair_cap_scope": "Same five TOTAL source-faithful helper/instance/elaboration-context cycles per packet including all prior ordinary attempts; max two capped diagnostics and one full gate per cycle. No reset by agent/wrapper/category/split. Unrelated ordinary two-round rule retained.",
+  "historical_preparation_completed_cycle_account": {
+    "cycle": 2,
+    "diagnostic_passes_launched": 2,
+    "full_passes_launched": 1,
+    "attempt": "appa-procedure-c2-full"
+  },
+  "current_author_repair_policy": {
+    "source_faithful_generated_helper_and_instance_context_total_cycles": 5,
+    "actual_cycles_consumed": 2,
+    "final_cycle_diagnostics_used": 2,
+    "final_cycle_full_gates": 1,
+    "full_receipt": "verification/appa-procedure-c2-full/result.json",
+    "reset_by_wrapper_agent_or_category": false,
+    "source_mathematics_pins_axioms_and_all_checkers_unchanged": true,
+    "unrelated_substantive_repair_policy": "Separate ordinary two-round rule remains; no general research or checker waiver.",
+    "state": "Completed actual full mechanical PASS; no further repair run required for this packet.",
+    "counter_basis": "Explicit coordinator-supplied cycle/diagnostic accounting, independently closed against retained attempt histories; not inferred from a filename."
+  },
+  "historical_preparation_source_first_independent_review": "Coordinator-owned future gate; no prior science relabeled as this packet review",
+  "lean_build_run": true,
+  "axiom_check_run": true,
+  "comparator_run": true,
+  "mechanical_verification": {
+    "record": "PROJECT-S290 verification/appa-procedure-c2-full/result.json",
+    "sha256": "2e7b8840bf5ce4008e21d4ea470b601c7b390b32614b47eea1f84ffb56058369",
+    "state": "PASS_BUILD_AXIOMS_SANDBOXED_COMPARATOR_LEAN_NANODA_CONRON",
+    "actual_lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "source_build": "Candidate project sources built explicitly; unchanged exact local outputs and pinned upstream caches may be reused, with upstream cache mounted read-only",
+    "cold_rebuild_claimed": false,
+    "serial_module_order": [
+      "Chapter02",
+      "Chapter02Model",
+      "Chapter10",
+      "AppendixA",
+      "AppendixAModel",
+      "AppendixAAssignment",
+      "AppendixAEdges",
+      "AppendixAMaster",
+      "AppendixAModelInterfaces",
+      "MigrationListChain",
+      "AppendixAPaths",
+      "AppendixASelectors",
+      "AppendixACutProcedure",
+      "AppendixAProcedure",
+      "AppendixAMonolithic",
+      "AppendixAModelControls",
+      "AppendixAProcedureControls",
+      "Challenge",
+      "Solution"
+    ],
+    "steps": [
+      {
+        "label": "lean-version",
+        "exit_code": 0,
+        "elapsed_seconds": 0.04198041500058025,
+        "stdout_sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3317255859728903,
+        "stdout_sha256": "0f1ae9b6750da7b2737b6cda7c013ede6e99dd8a07a1f560b7157ff275de80f1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter02Model",
+        "exit_code": 0,
+        "elapsed_seconds": 1.3247326000127941,
+        "stdout_sha256": "1d8ec2f25ce635ac0b7a522af3f8ae8e40ac2d219ff035e713492f9c1ad0da93",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Chapter10",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6179603019263595,
+        "stdout_sha256": "ef1c0a2fd0b2acd838c9ebe85936b390bbd841c860c9ba27cacf4f01e745a11a",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixA",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6090846719453111,
+        "stdout_sha256": "9f3a0c34672f7914c2e87697a9a329a46915b356a5e288705c820f6864a1d686",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAModel",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6079324720194563,
+        "stdout_sha256": "7db32d969b717cf96fb2f07a5a86787a4d2f61adc9567c618b0c38fd91fcc5f0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAAssignment",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6117663700133562,
+        "stdout_sha256": "63e38bbb79f395f84cc2cf5d6d86ec4f60eb0fb7a8f98f5385ba3b7e9daa6c63",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAEdges",
+        "exit_code": 0,
+        "elapsed_seconds": 1.594925881945528,
+        "stdout_sha256": "d118d9841f56f91b15dcc0a3075fb1bdbd4e27333cc0856cb7dac45657c7d07b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAMaster",
+        "exit_code": 0,
+        "elapsed_seconds": 1.613936832989566,
+        "stdout_sha256": "f7a57be0dc3d57a790606bfa46476b00f116a4f2eb72a6c65f784425e91867bf",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAModelInterfaces",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7530083439778537,
+        "stdout_sha256": "c1ddcc5322d3ee985fda8606fcbdc6720fbe06ad0292d121261df122a480312b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-MigrationListChain",
+        "exit_code": 0,
+        "elapsed_seconds": 0.9466521790018305,
+        "stdout_sha256": "8057443cb4e06852bce6f25404df1d416f2c70890c954f2ee72512a16339b887",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAPaths",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7377315739868209,
+        "stdout_sha256": "cb500f274ad25ce0419f92a56f3fe9267a7d3300d8ef7e4fc6e544ee314e0e24",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixASelectors",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6626154159894213,
+        "stdout_sha256": "a4d64dab6aa1b9f78bb8e14dfe61b34d02823b699e13a4950112185b7d50c26b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixACutProcedure",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6487011390272528,
+        "stdout_sha256": "a053d1d2dfb0bfba2bd755106f3d79baa1ab00278f62b74238aca9987f591499",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAProcedure",
+        "exit_code": 0,
+        "elapsed_seconds": 1.6615632659522817,
+        "stdout_sha256": "156242b7df9599554c282ccebe19f206c57ca60f82725d18532fc77a1e27c98d",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAMonolithic",
+        "exit_code": 0,
+        "elapsed_seconds": 1.649270472000353,
+        "stdout_sha256": "826d9eeb61bdc1332f555d90ba7ff1080bd03a4d7891657f8637ac4d28e322d1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAModelControls",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7802978799445555,
+        "stdout_sha256": "1971aa323720da7be715bedac0670f76b03f617842052cb78c1a9cce7a5364d4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-AppendixAProcedureControls",
+        "exit_code": 0,
+        "elapsed_seconds": 1.7174901110120118,
+        "stdout_sha256": "acbf7a04f4d11eff7ce78126028f302585356ff4c5996de169d9ce78534b3f55",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Challenge",
+        "exit_code": 0,
+        "elapsed_seconds": 8.787735052057542,
+        "stdout_sha256": "751fdd797d847ca353e85033637fcc5018a430ec2bd1519474a5cc7343978ba8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "build-Solution",
+        "exit_code": 0,
+        "elapsed_seconds": 3.440955117926933,
+        "stdout_sha256": "74b88e66a4fdec989043c8e262f05b4b003e23eea5d935dc18aa5e21a54d6d7f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "default-build",
+        "exit_code": 0,
+        "elapsed_seconds": 4.488149581942707,
+        "stdout_sha256": "e7d9b5cfb18f15a5f371810789025a8678b99d5583e2da091f6abf103a5c3b10",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "axioms",
+        "exit_code": 0,
+        "elapsed_seconds": 15.752021985012107,
+        "stdout_sha256": "5771fe81af4c5dfe91317cabd733686b5e5bfb275522f2f46d332ae4747353f8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "label": "comparator",
+        "exit_code": 0,
+        "elapsed_seconds": 30.537475113058463,
+        "stdout_sha256": "4906383c06d29f1f85e78fb50427411e539395f21dbbdeaef7516131d8b3ab3b",
+        "stderr_sha256": "7d5914578867f7566e2fb88af36272824c6aa40b8e4828cfcea23485a4fa693c"
+      }
+    ],
+    "solution_axioms": {
+      "AppendixATheory.allFiberCheck_eq_true_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.solveEmbedding_terminal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixAPaths.palomar_connectedCheck_eq_true_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_allFiberCheck_eq_true_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_cutHolds_iff_sourceCutRow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_rejectedCut_valid": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_retainCut_card_lt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_cutRun_correct": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_masterPool_iff_source_rows": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_correct": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_none_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_some_optimal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_terminal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_history_preserves": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_rejection_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_solveEmbedding_full_cap_none_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_returned_monolithic_optimum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_returned_none_iff_monolithic_infeasible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_exactMin_singleton": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_singleton_rejection_control": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_disconnected_checker_rejects": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_disconnected_actual_one_rejection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_reversed_procedure_optimum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_empty_logical_procedure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_zero_cap_procedure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "AppendixATheory.palomar_impossible_size_procedure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "completed_utc": "2026-11-07T07:00:45.641379+00:00",
+    "resources": {
+      "memory_max": 12884901888,
+      "swap_max": 0,
+      "cpu_max": [
+        200000,
+        100000
+      ],
+      "memory_peak_bytes": 8868814848,
+      "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n"
+    },
+    "kernels_passed": [
+      "Lean default",
+      "NanoDa",
+      "con-ron"
+    ],
+    "source_header_scanner_sha256": "6919911f9905fcc9f01cac96e8c98a348a192a5550a10d127b0b3ced2d74bc5a",
+    "warning_free_claimed": false,
+    "limits": [
+      "Retained actual logs may include linters, deliberate Challenge placeholder warnings and informational kernel notices.",
+      "Unchanged exact local outputs and pinned read-only upstream caches may be reused.",
+      "Runtime, compiler, upstream cache and checker binary trust remain; independent reviewer inspected receipts, did not rerun checks."
+    ]
+  },
+  "unchanged_proof_compiler_inputs": {
+    "AppendixAPaths.lean": "50fc946f9986b36026766c83e7c4e4aa16dd6fc8cf91997e3b5056bc978ebe6e",
+    "comparator.json": "e645177c0166f6f08736e1ec31768e524531cb503680462abae79286a0b881ec",
+    "lake-manifest.json": "9f9b98375d5d24a7748f5d7418bf26105f17d8dfcdea38cb16b26899a6416424",
+    "AppendixAProcedureControls.lean": "efa44dd74aa37d74599fb1eff9cf9d51e4c6807184af5af17676c51d0659610b",
+    "Solution.lean": "fa1d3cfe1c11f34ccffc9fb05c5b11d8b478474867ce36e64d642d8fc7d4337e",
+    "AppendixAModelControls.lean": "3a41f91b050485dc0238c1441bd74b14d45fef37a22125dafe663641adca3192",
+    "AppendixAModelInterfaces.lean": "6f3a88bd0ab4c9aefb421eb8bbc4f0f8be4ac29c364dc8b5c9aac6df1f6e3fdf",
+    "AppendixASelectors.lean": "99517b05ca73ebaf88bab9422c0847556b36bdeaff711b97b1db4a7a5f6aaacc",
+    "Chapter02.lean": "3019ef1caad4ab531143bd937fae56812bb9959a658bbe7368b5d5c761cc08af",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "AppendixAProcedure.lean": "32200e91985f4590aa7803818e46b586a9a06dc48deb20ba474223ffb60bf8d7",
+    "AppendixAAssignment.lean": "eb941e50799fcfda60df2d06c79f4a9590c31758480d1b30c57957f61312c912",
+    "Chapter10.lean": "8a91be8dd1e48d1d263dad332c95e60745553bcd12aeefbfcf2093bfc521e77d",
+    "Chapter02Model.lean": "01043a5cc7eb7291f008533cf2c8276773368541a7a15ef83756f50fc6f3a535",
+    "AppendixAModel.lean": "0c11600a4cecfe1fe077aafc9d852b1bcbeff5936d154ae6fb57224bbf0a3428",
+    "Challenge.lean": "b9645be77bf9a1343c03c77b7b3a3c1a57dbc8a6db51a7421d6930be0aa775e7",
+    "AxiomAudit.lean": "804583b90a02f32b1c28b93adff9d68a0ce9a1af8dd9bd355f381a53f2068a61",
+    "AppendixACutProcedure.lean": "679903d8d7e813849ddad4e3ed699f3d6d6d23d7b06821a88e4dbc1d5de9469c",
+    "AppendixA.lean": "388b91a40bbec2428f4bd1e58cdd18dc62f19bde7aa9d566d6173831bc6ad95f",
+    "AppendixAEdges.lean": "6aac3974d2e1e5ac78218509a4c2d7b8f6408b532fcd2f233c9de973b75a0474",
+    "AppendixAMonolithic.lean": "fb9e832593fad7b92c5fa167e3913b45196f89cfbf3d63dd316821bcf702d671",
+    "lakefile.toml": "3161ab20876533cf519c8630895e25870570d6622ff6d9a0a385159797ab761c",
+    "AppendixAMaster.lean": "d4f6dba16ba27118ba08c7be658280acd5173d578604a199ff99a8752a4cacc0",
+    "MigrationListChain.lean": "2718aee7381327f06343ac5e8cce710c113f524b952758b53e666c2186487e7a"
+  },
+  "additional_unchanged_diagnostic_inputs": {
+    "MatcherDiagnostics.lean": "a5f3573b6a2b71fff8fa54152effd5d5093f7d0d8d2890792e67e95774cba298"
+  },
+  "documentary_closure": "Coordinator retains independent exact-delta closure separately; this file does not certify its own successor.",
+  "new_public_commit": false,
+  "submitted": false,
+  "registered": false,
+  "warning_accounting_qualification": {
+    "scope": "Originating independent PROCEDURE observation, preserving the producer raw count and all original logs",
+    "actual_warning_prefixed_non_sorry_lines": 217,
+    "distinct_prefixed_messages": 28,
+    "raw_non_sorry_substring_lines": 220,
+    "additional_hint_lines": 3
+  }
+}

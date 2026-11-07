@@ -1,0 +1,391 @@
+version: v0.4
+project:
+  name: Complete finite connectivity checker and exact cut procedure
+  description: Actual finite assignment pool, exact-minimum choice, complete connectivity checker, genuine
+    disconnected-fiber boundary cuts, strict progress and history preservation yield terminal optimum
+    or cap-relative infeasibility; cap n covers every finite fiber. All existing owning control propositions
+    are complete compared SUPPORT components.
+  authors:
+  - David E. Bernal Neira
+  responsible_maintainers:
+  - David E. Bernal Neira
+  license: Apache-2.0
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+  - math.OC
+  msc2020:
+  - 05C83
+  - 90C10
+sources:
+- title: Modern computational approaches to nonlinear discrete optimization and applications in process
+    systems engineering
+  authors:
+  - David E. Bernal Neira
+  type: other
+  relationship: adapts
+  location: Carnegie Mellon University Ph.D. thesis, 2021, Appendix A, printed pages 445–470 / PDF pages
+    483–508. Original ChEmbedding/embedding.tex; exact S279 argument units A13, A14, A15.
+  note: Original ChEmbedding/embedding.tex SHA256 bd060c68572047a7fcbbdced4de9f9f706f65c9779c2b528333bb3c4bec55ac6.
+    Original statements, repaired/qualified retained results, new supporting proofs, controls and empirical
+    evidence keep separate dispositions. General adopted graph/algebra results remain background or unformalized.
+    Thesis tutorial is present only in this cited source version.
+- title: Integer Programming Techniques for Minor-Embedding in Quantum Annealers
+  authors:
+  - David E. Bernal
+  - Kyle E. C. Booth
+  - Raouf Dridi
+  - Hedayat Alghassi
+  - Sridhar Tayur
+  - Davide Venturelli
+  id: doi:10.1007/978-3-030-58942-4_8
+  type: paper
+  relationship: adapts
+  location: CPAIOR 2020, LNCS 12296, pp. 112–129; held eighteen-page version of record.
+  note: Recovered held PDF SHA256 dd4fca9120dab12751e097e4e4d9cadb10af5f1635b9b3b303181a4b63b6e8ee. Separate
+    primary version, not asserted to be an original thesis archive member. Six-author mathematical credit
+    is distinct from current proof-software/formalization responsibility. The thesis algebra tutorial
+    is absent from this held final paper; no published-tutorial defect is claimed. Other preprint/publication
+    versions are not silently equated. No author endorsement, rights transfer or historical software/experimental
+    verification is implied.
+- title: A novel algebraic geometry compiling framework for adiabatic quantum computations
+  authors:
+  - Raouf Dridi
+  - Hedayat Alghassi
+  - Sridhar Tayur
+  id: arxiv:1810.01440
+  type: preprint
+  relationship: background
+  location: Source-cited prior equational approach, 2018.
+  note: Background mathematical attribution only. This packet does not certify every cited algebraic formulation
+    or adopted general theorem.
+status:
+  scope: Actual finite assignment pool, exact-minimum choice, complete connectivity checker, genuine disconnected-fiber
+    boundary cuts, strict progress and history preservation yield terminal optimum or cap-relative infeasibility;
+    cap n covers every finite fiber. All existing owning control propositions are complete compared SUPPORT
+    components. Original thesis and held 2020 joint publication are separate versions. These exact retained
+    finite results preserve their explicit repairs and qualifications. No historical solver, implementation,
+    generator identity, sampling law, hardware campaign, general contraction/deletion equivalence, optional
+    objective or adopted general algebra theorem is certified. Original claim dispositions are unchanged;
+    components and controls are not new research credits. Classical noncomputable finite choice is mathematical
+    exactness, with a rejection bound of 2^(n*m), not executable commercial-solver runtime, timeout/status
+    or recovered-program validation. The local-neighbor source checker is repaired.
+  main_results:
+  - declaration: AppendixAPaths.palomar_connectedCheck_eq_true_iff
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_allFiberCheck_eq_true_iff
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_cutHolds_iff_sourceCutRow
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_rejectedCut_valid
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_retainCut_card_lt
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_cutRun_correct
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_masterPool_iff_source_rows
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_correct
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_none_iff
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_some_optimal
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_terminal
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_history_preserves
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_rejection_bound
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_solveEmbedding_full_cap_none_iff
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_returned_monolithic_optimum
+    file: Solution.lean
+    comparator_config: comparator.json
+  - declaration: AppendixATheory.palomar_returned_none_iff_monolithic_infeasible
+    file: Solution.lean
+    comparator_config: comparator.json
+  package_verification: Completed actual local checks and bounded independent review; exact evidence in
+    VERIFICATION.json. Exact documentary/export closure is separately retained by coordinator; all new
+    external stages remain unperformed.
+  support_obligations:
+  - declaration: AppendixATheory.allFiberCheck_eq_true_iff
+    role: Complete canonical necessary support proposition. Source types/universes, standard axioms and
+      genuine Comparator/three-kernel proof checks are required; no computational exemption.
+    independent_proof_role: Deliberate source-support Challenge hole compared to the genuine source proof
+      in Solution
+  - declaration: AppendixATheory.solveEmbedding_terminal
+    role: Complete canonical necessary support proposition. Source types/universes, standard axioms and
+      genuine Comparator/three-kernel proof checks are required; no computational exemption.
+    independent_proof_role: Deliberate source-support Challenge hole compared to the genuine source proof
+      in Solution
+  support_component_interfaces:
+  - declaration: AppendixATheory.palomar_disconnected_actual_one_rejection
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_disconnected_checker_rejects
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_empty_logical_procedure
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_exactMin_singleton
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_impossible_size_procedure
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_reversed_procedure_optimum
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_singleton_rejection_control
+    role: Complete compared canonical control/support proposition; no independent research credit
+  - declaration: AppendixATheory.palomar_zero_cap_procedure
+    role: Complete compared canonical control/support proposition; no independent research credit
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Codex
+    tool_setup: Byte-identical accepted source closure; actual bounded build, exact original-source type
+      checks, axioms and genuine recursive comparison with all3kernels. No source/type/body/checker exemption.
+    prompting_notes: Preserve complete canonical source hypotheses, quantifiers, finite domains, graph/assignment/path/cap
+      conventions, polynomial equations and proof routes of the stated scope. Source-level elaboration
+      expansions must be tied to actual canonical prints and retain full computational VALUE/TYPE, constructor,
+      source-type and kernel checks. No circular oracle premise or weakened statement.
+    cost:
+      spend_usd: unknown; native model/counters/inclusion and attributable billing unavailable
+      wall_time: Actual bounded command durations and resource peak are recorded in the hashed receipt;
+        model usage/cost unavailable.
+      hardware: Local Linux12GiB/no-swap/two-CPU limit; pinned upstream cache shared read-only, candidate
+        project modules compiled.
+  notes: No new theorem credit. Native helper token counters, observed runtime identity, billing and parent
+    inclusion/overlap unavailable. Only coordinator writes ledger. Subsequent coordinator actual local
+    checks and bounded independent review are bound in VERIFICATION.json. Historical static preparation
+    method entries retain their original scope; native model/helper tokens, inclusion/overlap, estimated
+    cost and billing remain unknown.
+fidelity:
+  divergences: Original thesis and held 2020 joint publication are separate versions. These exact retained
+    finite results preserve their explicit repairs and qualifications. No historical solver, implementation,
+    generator identity, sampling law, hardware campaign, general contraction/deletion equivalence, optional
+    objective or adopted general algebra theorem is certified. Original claim dispositions are unchanged;
+    components and controls are not new research credits. Classical noncomputable finite choice is mathematical
+    exactness, with a rejection bound of 2^(n*m), not executable commercial-solver runtime, timeout/status
+    or recovered-program validation. The local-neighbor source checker is repaired.
+  comparison_boundary: Exact complete source theorem types and full computational definition bodies. No
+    definition exemption, checker disabling or source-theorem weakening.
+review:
+  status: agent-reviewed
+  notes: Independent bounded package/interface review ACCEPT_SCOPED_MATHEMATICS_AND_RECORDED_MECHANICS_WITH_MINOR_DOCUMENTARY_FINDINGS,
+    no mathematical or mechanical mandatory finding. Actual local build, all selected transitive axioms
+    and genuine sandboxed Comparator with Lean/NanoDa/con-ron passed; consult VERIFICATION.json for exact
+    receipts, scope, warnings, cache/resource/trust/usage and external-stage limits. Documentary successor
+    closure is separately recorded by the coordinator. Requested Astra/high is not observed runtime identity.
+    No human peer review or Palomar service verdict is claimed.
+alignment:
+  namespace: AppendixA / AppendixAPaths / AppendixATheory / Chapter10
+  statements:
+  - source: AppendixAPaths.connectedCheck_eq_true_iff
+    lean: AppendixAPaths.palomar_connectedCheck_eq_true_iff
+    module: Solution
+    source_file: lean-modern/AppendixAPaths.lean
+    source_start_line: 159
+    signature_sha256: 5738c5cd724190d12729d81964e32ff8010e2d7a716e63a070d6f2b5c2517d40
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.allFiberCheck_eq_true_iff
+    lean: AppendixATheory.palomar_allFiberCheck_eq_true_iff
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 16
+    signature_sha256: 712b1268d2b2be67b546bbef25207f0f38ccff504c12a847d574ea1d1da9886a
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.cutHolds_iff_sourceCutRow
+    lean: AppendixATheory.palomar_cutHolds_iff_sourceCutRow
+    module: Solution
+    source_file: lean-modern/AppendixACutProcedure.lean
+    source_start_line: 42
+    signature_sha256: 96c2e385229e0b0a95e2852bc3fe46877dbf36462e55bb236bdd192748be19fc
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.rejectedCut_valid
+    lean: AppendixATheory.palomar_rejectedCut_valid
+    module: Solution
+    source_file: lean-modern/AppendixACutProcedure.lean
+    source_start_line: 109
+    signature_sha256: 93fa29f8f366ef67e4d199d6c88790b201e5f2026ecb6ed972720f32aed0ab48
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.retainCut_card_lt
+    lean: AppendixATheory.palomar_retainCut_card_lt
+    module: Solution
+    source_file: lean-modern/AppendixACutProcedure.lean
+    source_start_line: 121
+    signature_sha256: 9db75139bab21d44ad923d343be0410b4fd2836d8abb94cdd4e1c19d221c4436
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.cutRun_correct
+    lean: AppendixATheory.palomar_cutRun_correct
+    module: Solution
+    source_file: lean-modern/AppendixACutProcedure.lean
+    source_start_line: 164
+    signature_sha256: 0359279630904952a7cd01b71028dd54321acabf0f15923d415dd95860c9add0
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.masterPool_iff_source_rows
+    lean: AppendixATheory.palomar_masterPool_iff_source_rows
+    module: Solution
+    source_file: lean-modern/AppendixAMonolithic.lean
+    source_start_line: 79
+    signature_sha256: 6c283d80a2545db57bfd1d50f3bf8bd254db5d2f8cfc887c5b21824fbcc6cad9
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_correct
+    lean: AppendixATheory.palomar_solveEmbedding_correct
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 26
+    signature_sha256: 102dfcc3943d101b58cad8463e0b47a01c5d1d889b61e7d0e54a8fef60222e90
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_none_iff
+    lean: AppendixATheory.palomar_solveEmbedding_none_iff
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 39
+    signature_sha256: 9fe58da0438dea24d3f2a04efe9185d5c2cdedff3eddbebc9b6de26681a6a4ef
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_some_optimal
+    lean: AppendixATheory.palomar_solveEmbedding_some_optimal
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 50
+    signature_sha256: df8f1a1a748ceb3b3de80bdc5dcb8aefed2e12d315baade0946e12fd189c4498
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_terminal
+    lean: AppendixATheory.palomar_solveEmbedding_terminal
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 57
+    signature_sha256: 7569638de13c5dc0b4d4a613652e7ae9c928c22f7dd2ea575983fa87caa80ddc
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_history_preserves
+    lean: AppendixATheory.palomar_solveEmbedding_history_preserves
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 65
+    signature_sha256: 5214ee9583576a97fb31234aa7ce02b599decadb60945606ba5ec218c78ce965
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_rejection_bound
+    lean: AppendixATheory.palomar_solveEmbedding_rejection_bound
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 80
+    signature_sha256: c993d6ebc9a085b70752daf686466c714024efeb8968dcda60ee9ca2c29abe88
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.solveEmbedding_full_cap_none_iff
+    lean: AppendixATheory.palomar_solveEmbedding_full_cap_none_iff
+    module: Solution
+    source_file: lean-modern/AppendixAProcedure.lean
+    source_start_line: 95
+    signature_sha256: cad727394859b4def21614d6831a2502bfb47814f6882902232ec28b25a03014
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.returned_monolithic_optimum
+    lean: AppendixATheory.palomar_returned_monolithic_optimum
+    module: Solution
+    source_file: lean-modern/AppendixAMonolithic.lean
+    source_start_line: 92
+    signature_sha256: 69a233156cd7ed2fce75f891ae5f0674c2b03f1b502d673c14f67d2224668746
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.returned_none_iff_monolithic_infeasible
+    lean: AppendixATheory.palomar_returned_none_iff_monolithic_infeasible
+    module: Solution
+    source_file: lean-modern/AppendixAMonolithic.lean
+    source_start_line: 98
+    signature_sha256: 360e80a46acf61d9e97d138847d39dfbb23fa0b7fd2905008a32f1376c987198
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.exactMin_singleton
+    lean: AppendixATheory.palomar_exactMin_singleton
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 11
+    signature_sha256: f178e3bc10daf070c2e1d8f87ea6b9c3bf5ffd220cdd7de8d5428dc5084b02e5
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.singleton_rejection_control
+    lean: AppendixATheory.palomar_singleton_rejection_control
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 15
+    signature_sha256: 756d74c0f65e1362a187b87a3d16baf912fb22e459bc056ade2e07e10463500e
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.disconnected_checker_rejects
+    lean: AppendixATheory.palomar_disconnected_checker_rejects
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 25
+    signature_sha256: 356436fd40e3a2ae8459aa6905ff33ee0c0f54aec57f1ec5fbd404ffa1f8a2ce
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.disconnected_actual_one_rejection
+    lean: AppendixATheory.palomar_disconnected_actual_one_rejection
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 32
+    signature_sha256: 3287a04a920ca58ca6fea3cd2a528a44d60e9c525a2fd88bffe0db082aad5ac6
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.reversed_procedure_optimum
+    lean: AppendixATheory.palomar_reversed_procedure_optimum
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 42
+    signature_sha256: ff2100efda27714e6ed03346e9160d219132621e5ec0bcc368c7512b9cc60780
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.empty_logical_procedure
+    lean: AppendixATheory.palomar_empty_logical_procedure
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 55
+    signature_sha256: 1f9f5e10abab55e6a9e4686447d57b837616bf71c38575f7fcf85c0fe8951008
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.zero_cap_procedure
+    lean: AppendixATheory.palomar_zero_cap_procedure
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 64
+    signature_sha256: 45202a09c6e39af40fd2121d328ac6c48b46a464ea9a8867e36cacc5a4c7bbcf
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+  - source: AppendixATheory.impossible_size_procedure
+    lean: AppendixATheory.palomar_impossible_size_procedure
+    module: Solution
+    source_file: lean-modern/AppendixAProcedureControls.lean
+    source_start_line: 70
+    signature_sha256: f3f939448de22ae474dbf01f4fe0889a20046ebc9926f930e54f9377a8adefdf
+    note: Complete accepted source interface; one component of the scoped family.
+    status: exact source alias
+acknowledgements: Cited/joint source researchers, Lean/Mathlib contributors, and AI-assisted formal development.
+  Bibliographic authorship and formalization responsibility are distinct; no other source-author endorsement
+  is claimed.
